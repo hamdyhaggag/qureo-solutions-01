@@ -1,4 +1,4 @@
-﻿<!DOCTYPE html>
+<!DOCTYPE html>
 
 <html dir="rtl" lang="ar">
 
@@ -14,16 +14,21 @@
 	<main class="app-shell">
 		<header class="topbar"><a class="logo-wrap" href="#top"><img alt="Zero One Academy"
 					src="zero-one-logo.jpeg" /><span>ZERO ONE<br /><small>أكاديمية</small></span></a>
-			<nav><a href="#chapters">الفصول</a><a href="#how">طريقة الاستخدام</a><a href="#playground">المحرر</a></nav>
+			<nav><a href="#guide">الشرح</a><a href="#chapters">الفصول</a><a href="#playground">المحرر</a><a href="#how">طريقة الاستخدام</a></nav>
 			<div class="topbar-chip">حلول كيريو · Zero One</div>
 		</header>
 		<section class="hero" id="top">
 			<div class="hero-copy"><span class="pill"><i></i> مراجعة أذكى · نسخ أسرع</span>
 				<h1>ذاكر السؤال.<br /><em>خد الإجابة.</em><br />وكمل.</h1>
 				<p>حلول فصول البرمجة والذكاء الاصطناعي مرتبة في وحدات قصيرة بدل المقالات الطويلة.</p>
-				<div class="hero-actions"><a class="primary-btn" href="#chapters">ابدأ من الفصول <span>←</span></a><span
-						class="hero-note">17 فصلًا · أسئلة وأكواد جاهزة للنسخ</span><span class="credit-line">إعداد
-						وتطوير: مهندس حمدي حجاج · مهندس أحمد حجاج</span></div>
+				<div class="hero-actions">
+					<div class="hero-copy-actions">
+						<a class="primary-btn" href="#chapters">ابدأ من الفصول <span>←</span></a>
+						<a class="secondary-btn" href="#guide">ملزمة الشرح 📖</a>
+					</div>
+					<span class="hero-note">17 فصلًا · شرح مبسط وأسئلة وأكواد جاهزة للنسخ</span><span class="credit-line">إعداد
+						وتطوير: مهندس حمدي حجاج · مهندس أحمد حجاج</span>
+				</div>
 			</div>
 			<div class="hero-visual">
 				<div class="orbit orbit-one"></div>
@@ -43,6 +48,1803 @@
 			<div class="stats-text"><strong>مصمم للمذاكرة السريعة</strong><span>افتح الفصل، اختار الوحدة، وانسخ الإجابة
 					اللي تحتاجها.</span></div>
 		</section>
+
+		<!-- ═══ STUDY GUIDE SECTION ═══ -->
+		<section class="guide-section" id="guide">
+			<div class="section-intro">
+				<div>
+					<span class="section-kicker">ملزمة JavaScript للمبتدئين · أكاديمية Zero One</span>
+					<h2>شرح مبسّط لمنهج الـ 17 فصل</h2>
+				</div>
+				<p>اقرأ الفكرة، افهم المثال، واضغط «جرّب في المحرر» لتشغيل الكود بإيدك خطوة بخطوة.</p>
+			</div>
+
+			<!-- Quick Reference Hub -->
+			<div class="guide-ref-hub">
+				<div class="guide-ref-bar">
+					<div class="guide-ref-tabs" role="tablist" aria-label="أساسيات ومراجع سريعة">
+						<button class="guide-ref-tab active" type="button" role="tab" aria-selected="true" data-ref-tab="start">🧭 إزاي تذاكر + 5 قواعد</button>
+						<button class="guide-ref-tab" type="button" role="tab" aria-selected="false" data-ref-tab="glossary">📖 قاموس المصطلحات</button>
+						<button class="guide-ref-tab" type="button" role="tab" aria-selected="false" data-ref-tab="symbols">🔣 ملخص الرموز</button>
+						<button class="guide-ref-tab" type="button" role="tab" aria-selected="false" data-ref-tab="tips">🚀 نصيحة أخيرة</button>
+					</div>
+					<button class="guide-ref-toggle" id="guideRefToggle" type="button" aria-expanded="true">إخفاء الأساسيات ⌃</button>
+				</div>
+
+				<div class="guide-ref-body" id="guideRefBody">
+					<!-- Tab 1: How to study + 5 Rules -->
+					<div class="guide-ref-pane" data-ref-pane="start">
+						<div class="guide-start-grid">
+							<div class="guide-bento-card">
+								<div class="guide-bento-head">
+									<span class="guide-bento-icon">🎯</span>
+									<div>
+										<h3>إزاي تذاكر من الملزمة؟</h3>
+										<small>3 خطوات بسيطة تخليك جاهز لأي سؤال</small>
+									</div>
+								</div>
+								<ol class="guide-steps-list">
+									<li><span class="guide-step-num">1</span><span>اقرأ الشرح والمثال.</span></li>
+									<li><span class="guide-step-num">2</span><span>افتح المحرر وجرّب الكود بإيدك (متنسخهوش بس!).</span></li>
+									<li><span class="guide-step-num">3</span><span>حُل أسئلة الفصل على المنصة.</span></li>
+								</ol>
+								<div class="guide-bento-note">✨ كل اللي في الملزمة هو بالظبط اللي هتحتاجه في الأسئلة، ومفيش فيها حاجة زيادة.</div>
+							</div>
+
+							<div class="guide-bento-card">
+								<div class="guide-bento-head">
+									<span class="guide-bento-icon">📌</span>
+									<div>
+										<h3>5 قواعد لازم تحفظها</h3>
+										<small>أساسيات كتابة كود سليم من أول مرة</small>
+									</div>
+								</div>
+								<ul class="guide-rules-list">
+									<li><span class="guide-rule-badge">1</span><span>كل أمر بينتهي بـ <code class="gc-ic">;</code> (فاصلة منقوطة).</span></li>
+									<li><span class="guide-rule-badge">2</span><span>الحروف الكبيرة والصغيرة بتفرق: <code class="gc-ic">console</code> غير <code class="gc-ic">Console</code>.</span></li>
+									<li><span class="guide-rule-badge">3</span><span>أي كلام (نص) بنكتبه بين علامات تنصيص <code class="gc-ic">" "</code>.</span></li>
+									<li><span class="guide-rule-badge">4</span><span>أي قوس بنفتحه لازم نقفله: <code class="gc-ic">( )</code> و <code class="gc-ic">{ }</code>.</span></li>
+									<li><span class="guide-rule-badge">5</span><span>الحروف جوه النص بتفرق كمان: <code class="gc-ic">"Hello"</code> غير <code class="gc-ic">"hello"</code>. اكتب النص زي ما هو مكتوب في السؤال بالحرف.</span></li>
+								</ul>
+							</div>
+						</div>
+					</div>
+
+					<!-- Tab 2: Glossary -->
+					<div class="guide-ref-pane" data-ref-pane="glossary" hidden>
+						<div class="guide-glossary-grid">
+							<div class="guide-term-card"><span class="guide-term-title">Console</span><p>الشاشة اللي بتظهر فيها النتيجة.</p></div>
+							<div class="guide-term-card"><span class="guide-term-title">Comment</span><span class="guide-term-ar">(تعليق)</span><p>سطر بيبدأ بـ <code class="gc-ic">//</code> والكمبيوتر بيتجاهله.</p></div>
+							<div class="guide-term-card"><span class="guide-term-title">Variable</span><span class="guide-term-ar">(متغير)</span><p>صندوق بنخزّن فيه قيمة وعليه اسم.</p></div>
+							<div class="guide-term-card"><span class="guide-term-title">Declaration</span><span class="guide-term-ar">(إعلان)</span><p>إننا نعمل المتغير بـ <code class="gc-ic">let</code>.</p></div>
+							<div class="guide-term-card"><span class="guide-term-title">Assignment</span><span class="guide-term-ar">(إسناد)</span><p>إننا نحط قيمة في المتغير بـ <code class="gc-ic">=</code>.</p></div>
+							<div class="guide-term-card"><span class="guide-term-title">Condition</span><span class="guide-term-ar">(شرط)</span><p>سؤال إجابته <code class="gc-ic">true</code> أو <code class="gc-ic">false</code>.</p></div>
+							<div class="guide-term-card"><span class="guide-term-title">Operator</span><span class="guide-term-ar">(معامل)</span><p>رمز زي <code class="gc-ic">+</code> و <code class="gc-ic">==</code> و <code class="gc-ic">&gt;=</code> و <code class="gc-ic">&amp;&amp;</code>.</p></div>
+							<div class="guide-term-card"><span class="guide-term-title">Loop</span><span class="guide-term-ar">(حلقة)</span><p>تكرار أمر عدد مرات، زي <code class="gc-ic">for</code>.</p></div>
+							<div class="guide-term-card"><span class="guide-term-title">Function</span><span class="guide-term-ar">(دالة)</span><p>ماكينة بتاخد قيمة وترجّع نتيجة.</p></div>
+							<div class="guide-term-card"><span class="guide-term-title">Argument / Parameter</span><span class="guide-term-ar">(وسيط)</span><p>القيمة اللي بندخلها للدالة.</p></div>
+							<div class="guide-term-card"><span class="guide-term-title">Return</span><p>كلمة بترجّع نتيجة الدالة.</p></div>
+							<div class="guide-term-card"><span class="guide-term-title">Type</span><span class="guide-term-ar">(نوع)</span><p>رقم (<code class="gc-ic">Number</code>) أو نص (<code class="gc-ic">String</code>).</p></div>
+							<div class="guide-term-card"><span class="guide-term-title">Array</span><span class="guide-term-ar">(مصفوفة)</span><p>قايمة قيم بين <code class="gc-ic">[ ]</code>.</p></div>
+							<div class="guide-term-card"><span class="guide-term-title">Index</span><p>رقم ترتيب العنصر في المصفوفة، بيبدأ من <code class="gc-ic">0</code>.</p></div>
+						</div>
+					</div>
+
+					<!-- Tab 3: Symbols -->
+					<div class="guide-ref-pane" data-ref-pane="symbols" hidden>
+						<div class="guide-symbols-grid">
+							<div class="guide-symbol-card"><span class="guide-symbol-badge">=</span><span>حط قيمة (إسناد)</span></div>
+							<div class="guide-symbol-card"><span class="guide-symbol-badge">==</span><span>يساوي (القيمة)</span></div>
+							<div class="guide-symbol-card"><span class="guide-symbol-badge">===</span><span>يساوي (القيمة والنوع)</span></div>
+							<div class="guide-symbol-card"><span class="guide-symbol-badge">&lt; &gt; &lt;= &gt;=</span><span>مقارنات</span></div>
+							<div class="guide-symbol-card"><span class="guide-symbol-badge">&amp;&amp;</span><span>و (الشرطين معًا)</span></div>
+							<div class="guide-symbol-card"><span class="guide-symbol-badge">||</span><span>أو (أحد الشرطين)</span></div>
+							<div class="guide-symbol-card"><span class="guide-symbol-badge">++</span><span>زوّد واحد</span></div>
+							<div class="guide-symbol-card"><span class="guide-symbol-badge">*  /</span><span><code class="gc-ic">*</code> ضرب، <code class="gc-ic">/</code> قسمة</span></div>
+							<div class="guide-symbol-card"><span class="guide-symbol-badge">//</span><span>تعليق</span></div>
+							<div class="guide-symbol-card"><span class="guide-symbol-badge">[ ] { } ( )</span><span><code class="gc-ic">[ ]</code> مصفوفة، <code class="gc-ic">{ }</code> جسم الكود، <code class="gc-ic">( )</code> الشرط أو الوسيط</span></div>
+						</div>
+					</div>
+
+					<!-- Tab 4: Final Tips -->
+					<div class="guide-ref-pane" data-ref-pane="tips" hidden>
+						<div class="guide-tips-grid">
+							<div class="guide-tip-card"><span class="guide-tip-num">1</span><p>اقرا السؤال مرتين قبل ما تكتب.</p></div>
+							<div class="guide-tip-card"><span class="guide-tip-num">2</span><p>انسخ الحروف بالظبط (كبيرة وصغيرة ومسافات).</p></div>
+							<div class="guide-tip-card"><span class="guide-tip-num">3</span><p>لو الكود مش شغال، راجع: <code class="gc-ic">;</code> و <code class="gc-ic">""</code> و <code class="gc-ic">( )</code> و <code class="gc-ic">{ }</code>.</p></div>
+							<div class="guide-tip-card"><span class="guide-tip-num">4</span><p>جرّب في المحرر قبل ما تحل على المنصة.</p></div>
+						</div>
+					</div>
+				</div>
+			</div>
+
+			<!-- 17-Chapter Interactive Booklet -->
+			<div class="guide-booklet">
+				<aside class="guide-sidebar" aria-label="فهرس فصول الشرح">
+					<div class="guide-sidebar-head">
+						<div class="guide-progress-row">
+							<strong>فصول الملزمة</strong>
+							<span class="guide-progress-count" id="guideProgressText">0 / 17 مكتمل</span>
+						</div>
+						<div class="guide-progress-track"><div class="guide-progress-fill" id="guideProgressFill"></div></div>
+						<label class="guide-search-wrap">
+							<span>⌕</span>
+							<input type="search" id="guideSearchInput" autocomplete="off" placeholder="ابحث في الشرح (مثل: for أو typeof)…" />
+						</label>
+						<div class="guide-mode-row">
+							<span class="guide-mode-label">وضع القراءة:</span>
+							<button class="guide-mode-btn" id="guideViewAllBtn" type="button">عرض كل الفصول</button>
+						</div>
+					</div>
+
+					<div class="guide-nav-list" id="guideNavList" role="tablist" aria-label="اختر فصل الشرح">
+						<button class="guide-nav-item active" type="button" data-gch="1"><span class="guide-nav-num">01</span><span class="guide-nav-text"><strong>المقدمة</strong><span class="guide-nav-tag">البرمجة والـ Console</span></span><span class="guide-nav-done">✓</span></button>
+						<button class="guide-nav-item" type="button" data-gch="2"><span class="guide-nav-num">02</span><span class="guide-nav-text"><strong>الحسابات والنصوص</strong><span class="guide-nav-tag">العمليات والدمج</span></span><span class="guide-nav-done">✓</span></button>
+						<button class="guide-nav-item" type="button" data-gch="3"><span class="guide-nav-num">03</span><span class="guide-nav-text"><strong>المتغيرات</strong><span class="guide-nav-tag">الإعلان والإسناد</span></span><span class="guide-nav-done">✓</span></button>
+						<button class="guide-nav-item" type="button" data-gch="4"><span class="guide-nav-num">04</span><span class="guide-nav-text"><strong>مراجعة (1 إلى 3)</strong><span class="guide-nav-tag">مراجعة الفهم</span></span><span class="guide-nav-done">✓</span></button>
+						<button class="guide-nav-item" type="button" data-gch="5"><span class="guide-nav-num">05</span><span class="guide-nav-text"><strong>جملة if</strong><span class="guide-nav-tag">الشروط والقرارات</span></span><span class="guide-nav-done">✓</span></button>
+						<button class="guide-nav-item" type="button" data-gch="6"><span class="guide-nav-num">06</span><span class="guide-nav-text"><strong>جمل if – else</strong><span class="guide-nav-tag">وإلا والمقارنات</span></span><span class="guide-nav-done">✓</span></button>
+						<button class="guide-nav-item" type="button" data-gch="7"><span class="guide-nav-num">07</span><span class="guide-nav-text"><strong>else if</strong><span class="guide-nav-tag">أكتر من احتمال</span></span><span class="guide-nav-done">✓</span></button>
+						<button class="guide-nav-item" type="button" data-gch="8"><span class="guide-nav-num">08</span><span class="guide-nav-text"><strong>مراجعة (5 إلى 7)</strong><span class="guide-nav-tag">مراجعة الفهم</span></span><span class="guide-nav-done">✓</span></button>
+						<button class="guide-nav-item" type="button" data-gch="9"><span class="guide-nav-num">09</span><span class="guide-nav-text"><strong>العوامل المنطقية</strong><span class="guide-nav-tag">و (&amp;&amp;) · أو (||)</span></span><span class="guide-nav-done">✓</span></button>
+						<button class="guide-nav-item" type="button" data-gch="10"><span class="guide-nav-num">10</span><span class="guide-nav-text"><strong>العملية التكرارية (for)</strong><span class="guide-nav-tag">الحلقات والعدّاد</span></span><span class="guide-nav-done">✓</span></button>
+						<button class="guide-nav-item" type="button" data-gch="11"><span class="guide-nav-num">11</span><span class="guide-nav-text"><strong>مراجعة (9 و 10)</strong><span class="guide-nav-tag">مراجعة الفهم</span></span><span class="guide-nav-done">✓</span></button>
+						<button class="guide-nav-item" type="button" data-gch="12"><span class="guide-nav-num">12</span><span class="guide-nav-text"><strong>الدالة (1)</strong><span class="guide-nav-tag">Math والدوال الخاصة</span></span><span class="guide-nav-done">✓</span></button>
+						<button class="guide-nav-item" type="button" data-gch="13"><span class="guide-nav-num">13</span><span class="guide-nav-text"><strong>الدالة (2)</strong><span class="guide-nav-tag">وسيطين والعشوائي</span></span><span class="guide-nav-done">✓</span></button>
+						<button class="guide-nav-item" type="button" data-gch="14"><span class="guide-nav-num">14</span><span class="guide-nav-text"><strong>مراجعة (12 و 13)</strong><span class="guide-nav-tag">مراجعة الفهم</span></span><span class="guide-nav-done">✓</span></button>
+						<button class="guide-nav-item" type="button" data-gch="15"><span class="guide-nav-num">15</span><span class="guide-nav-text"><strong>الأنواع</strong><span class="guide-nav-tag">typeof و === والتحويل</span></span><span class="guide-nav-done">✓</span></button>
+						<button class="guide-nav-item" type="button" data-gch="16"><span class="guide-nav-num">16</span><span class="guide-nav-text"><strong>المصفوفة</strong><span class="guide-nav-tag">Array والـ Index</span></span><span class="guide-nav-done">✓</span></button>
+						<button class="guide-nav-item" type="button" data-gch="17"><span class="guide-nav-num">17</span><span class="guide-nav-text"><strong>مراجعة (15 و 16)</strong><span class="guide-nav-tag">مراجعة الفهم</span></span><span class="guide-nav-done">✓</span></button>
+						<div class="guide-nav-empty" id="guideNavEmpty" hidden>مفيش فصول مطابقة لبحثك</div>
+					</div>
+				</aside>
+
+				<div class="guide-stage" id="guideStage">
+					<!-- ═══ CHAPTER 1 ═══ -->
+					<article class="guide-chapter" data-gch="1">
+						<header class="gc-header">
+							<div class="gc-header-top">
+								<div class="gc-badges"><span class="gc-badge">الفصل 01</span><span class="gc-badge">أساسيات</span></div>
+								<button class="gc-jump-qa" type="button" data-jump-chapter="1">حل أسئلة الفصل ←</button>
+							</div>
+							<h3>الفصل 1: المقدمة</h3>
+							<div class="gc-goal"><strong>🎯 هنتعلم إيه؟</strong><span>يعني إيه برمجة، الـ Console، والتعليقات.</span></div>
+						</header>
+						<div class="gc-body">
+							<section class="gc-topic">
+								<div class="gc-topic-head"><span class="gc-topic-num">1</span><h4>يعني إيه برمجة؟</h4></div>
+								<p>البرمجة إننا نكتب أوامر للكمبيوتر خطوة بخطوة وهو ينفذها بالترتيب، زي وصفة الأكل بالظبط. في العالم أكتر من <strong>100 لغة برمجة</strong>، واحنا هنتعلم لغة اسمها <code class="gc-ic">JavaScript</code>.</p>
+							</section>
+
+							<section class="gc-topic">
+								<div class="gc-topic-head"><span class="gc-topic-num">2</span><h4>المحرر والـ Console</h4></div>
+								<div class="gc-compare-grid">
+									<div class="gc-mini-box"><strong>المحرر (Editor)</strong><p>الشاشة السودا اللي بنكتب فيها الكود.</p></div>
+									<div class="gc-mini-box"><strong>وحدة التحكم (Console)</strong><p>المكان اللي بتظهر فيه النتيجة بعد ما نضغط تشغيل الكود.</p></div>
+								</div>
+							</section>
+
+							<section class="gc-topic">
+								<div class="gc-topic-head"><span class="gc-topic-num">3</span><h4>أول أمر: <code class="gc-ic">console.log</code></h4></div>
+								<div class="gc-code-card">
+									<div class="gc-code-bar"><span class="gc-code-lang"><i></i>JS · أول برنامج</span><div class="gc-code-actions"><button class="gc-btn-copy" type="button">نسخ</button><button class="gc-btn-try" type="button">جرّب في المحرر ▶</button></div></div>
+<pre dir="ltr"><code><span class="tk-fn">console.log</span>(<span class="tk-str">"Hello"</span>);</code></pre>
+									<div class="gc-output"><span class="gc-out-label">› النتيجة في الـ Console:</span><span class="gc-out-val">Hello</span></div>
+								</div>
+								<p>خلينا نفهم كل جزء:</p>
+								<ul class="gc-list">
+									<li><code class="gc-ic">console.log( )</code> معناها: اطبع اللي بين القوسين.</li>
+									<li><code class="gc-ic">"Hello"</code> هو الكلام اللي هيتطبع، ولازم يكون بين علامات تنصيص.</li>
+									<li><code class="gc-ic">;</code> علامة نهاية الأمر.</li>
+								</ul>
+								<p>نفس الفكرة مع أي كلام:</p>
+								<div class="gc-code-card">
+									<div class="gc-code-bar"><span class="gc-code-lang"><i></i>JS · أكثر من سطر</span><div class="gc-code-actions"><button class="gc-btn-copy" type="button">نسخ</button><button class="gc-btn-try" type="button">جرّب في المحرر ▶</button></div></div>
+<pre dir="ltr"><code><span class="tk-fn">console.log</span>(<span class="tk-str">"Good morning"</span>);
+<span class="tk-fn">console.log</span>(<span class="tk-str">"Good night"</span>);</code></pre>
+									<div class="gc-output"><span class="gc-out-label">› النتيجة:</span><span class="gc-out-val">Good morning
+Good night</span></div>
+								</div>
+								<p>كل <code class="gc-ic">console.log</code> بيطبع في سطر جديد، والأوامر بتتنفذ من فوق لتحت.</p>
+							</section>
+
+							<section class="gc-topic">
+								<div class="gc-topic-head"><span class="gc-topic-num">4</span><h4>التعليقات (Comments)</h4></div>
+								<p>التعليق سطر الكمبيوتر بيتجاهله تمامًا. بيبدأ بـ <code class="gc-ic">//</code></p>
+								<div class="gc-code-card">
+									<div class="gc-code-bar"><span class="gc-code-lang"><i></i>JS · تعليق توضيحي</span><div class="gc-code-actions"><button class="gc-btn-copy" type="button">نسخ</button><button class="gc-btn-try" type="button">جرّب في المحرر ▶</button></div></div>
+<pre dir="ltr"><code><span class="tk-com">//when executed, the text is output to the console.</span>
+<span class="tk-fn">console.log</span>(<span class="tk-str">"Hello"</span>);</code></pre>
+									<div class="gc-output"><span class="gc-out-label">› النتيجة:</span><span class="gc-out-val">Hello</span><span class="gc-out-empty">بس — السطر الأول مش بيظهر.</span></div>
+								</div>
+								<p>بنستخدم التعليق في حاجتين:</p>
+								<ul class="gc-list">
+									<li>نكتب ملاحظة لنفسنا نفتكر الكود بيعمل إيه.</li>
+									<li>نوقّف سطر كود من غير ما نمسحه:</li>
+								</ul>
+								<div class="gc-code-card">
+									<div class="gc-code-bar"><span class="gc-code-lang"><i></i>JS · تعطيل سطر كود</span><div class="gc-code-actions"><button class="gc-btn-copy" type="button">نسخ</button><button class="gc-btn-try" type="button">جرّب في المحرر ▶</button></div></div>
+<pre dir="ltr"><code><span class="tk-fn">console.log</span>(<span class="tk-str">"Lion"</span>);
+<span class="tk-com">//console.log("Fish");</span>
+<span class="tk-fn">console.log</span>(<span class="tk-str">"Elephant"</span>);</code></pre>
+									<div class="gc-output"><span class="gc-out-label">› النتيجة:</span><span class="gc-out-val">Lion
+Elephant</span></div>
+								</div>
+								<p>كلمة <code class="gc-ic">Fish</code> ماظهرتش لأن سطرها بقى تعليق.</p>
+							</section>
+
+							<div class="gc-mistakes">
+								<h4>⚠️ أخطاء شائعة</h4>
+								<ul>
+									<li>نسيان علامة التنصيص الأخيرة: <code class="gc-ic">console.log("Hello);</code></li>
+									<li>نسيان <code class="gc-ic">;</code> في آخر السطر.</li>
+									<li>كتابة <code class="gc-ic">Console</code> بحرف <code class="gc-ic">C</code> كبير.</li>
+								</ul>
+							</div>
+
+							<div class="gc-practice">
+								<div class="gc-practice-head"><h4>✏️ تدريب</h4></div>
+								<p class="gc-practice-prompt">اطبع <code class="gc-ic">Good luck</code> في الـ Console.</p>
+								<div class="gc-practice-actions">
+									<button class="gc-reveal-btn" type="button">اكشف الحل 👀</button>
+								</div>
+								<div class="gc-practice-sol" hidden>
+									<div class="gc-code-card">
+										<div class="gc-code-bar"><span class="gc-code-lang"><i></i>الحل</span><div class="gc-code-actions"><button class="gc-btn-copy" type="button">نسخ</button><button class="gc-btn-try" type="button">جرّب في المحرر ▶</button></div></div>
+<pre dir="ltr"><code><span class="tk-fn">console.log</span>(<span class="tk-str">"Good luck"</span>);</code></pre>
+									</div>
+								</div>
+							</div>
+						</div>
+						<footer class="gc-footer">
+							<button class="gc-done-btn" type="button" data-done-btn="1">☐ خلصت فهم الفصل</button>
+							<div class="gc-pager">
+								<button class="gc-page-btn" type="button" disabled>→ الفصل السابق</button>
+								<button class="gc-page-btn primary" type="button" data-goto-gch="2">الفصل التالي ←</button>
+							</div>
+						</footer>
+					</article>
+
+					<!-- ═══ CHAPTER 2 ═══ -->
+					<article class="guide-chapter" data-gch="2" hidden>
+						<header class="gc-header">
+							<div class="gc-header-top">
+								<div class="gc-badges"><span class="gc-badge">الفصل 02</span><span class="gc-badge">عمليات ونصوص</span></div>
+								<button class="gc-jump-qa" type="button" data-jump-chapter="2">حل أسئلة الفصل ←</button>
+							</div>
+							<h3>الفصل 2: الحسابات والنصوص</h3>
+							<div class="gc-goal"><strong>🎯 هنتعلم إيه؟</strong><span>نخلي الكمبيوتر يحسب، ونفرّق بين الحساب والنص، وندمج الاتنين.</span></div>
+						</header>
+						<div class="gc-body">
+							<section class="gc-topic">
+								<div class="gc-topic-head"><span class="gc-topic-num">1</span><h4>الحساب</h4></div>
+								<p>لو كتبنا عملية حسابية من غير علامات تنصيص، الكمبيوتر بيحسبها:</p>
+								<div class="gc-code-card">
+									<div class="gc-code-bar"><span class="gc-code-lang"><i></i>JS · عملية جمع</span><div class="gc-code-actions"><button class="gc-btn-copy" type="button">نسخ</button><button class="gc-btn-try" type="button">جرّب في المحرر ▶</button></div></div>
+<pre dir="ltr"><code><span class="tk-fn">console.log</span>(<span class="tk-num">1400</span> + <span class="tk-num">3600</span>);</code></pre>
+									<div class="gc-output"><span class="gc-out-label">› النتيجة:</span><span class="gc-out-val">5000</span></div>
+								</div>
+								<p>رموز العمليات:</p>
+								<div class="gc-anatomy">
+									<div class="gc-anatomy-part"><code>+</code><span>جمع</span></div>
+									<div class="gc-anatomy-part"><code>-</code><span>طرح</span></div>
+									<div class="gc-anatomy-part"><code>*</code><span>ضرب (علامة النجمة، مش <code class="gc-ic">x</code>)</span></div>
+									<div class="gc-anatomy-part"><code>/</code><span>قسمة (مش <code class="gc-ic">÷</code>)</span></div>
+								</div>
+								<div class="gc-code-card">
+									<div class="gc-code-bar"><span class="gc-code-lang"><i></i>JS · العمليات الأربع</span><div class="gc-code-actions"><button class="gc-btn-copy" type="button">نسخ</button><button class="gc-btn-try" type="button">جرّب في المحرر ▶</button></div></div>
+<pre dir="ltr"><code><span class="tk-fn">console.log</span>(<span class="tk-num">100</span> - <span class="tk-num">50</span>);  <span class="tk-com">// 50</span>
+<span class="tk-fn">console.log</span>(<span class="tk-num">5</span> * <span class="tk-num">6</span>);     <span class="tk-com">// 30</span>
+<span class="tk-fn">console.log</span>(<span class="tk-num">10</span> / <span class="tk-num">5</span>);    <span class="tk-com">// 2</span></code></pre>
+									<div class="gc-output"><span class="gc-out-label">› النتيجة:</span><span class="gc-out-val">50
+30
+2</span></div>
+								</div>
+								<p>الكلام اللي بعد <code class="gc-ic">//</code> تعليق بنكتبه نوضّح بيه النتيجة، مش بيتنفذ.</p>
+							</section>
+
+							<section class="gc-topic">
+								<div class="gc-topic-head"><span class="gc-topic-num">2</span><h4>الفرق بين الحساب والنص</h4></div>
+								<div class="gc-code-card">
+									<div class="gc-code-bar"><span class="gc-code-lang"><i></i>JS · مقارنة مهمّة</span><div class="gc-code-actions"><button class="gc-btn-copy" type="button">نسخ</button><button class="gc-btn-try" type="button">جرّب في المحرر ▶</button></div></div>
+<pre dir="ltr"><code><span class="tk-fn">console.log</span>(<span class="tk-num">1</span> + <span class="tk-num">1</span>);     <span class="tk-com">// 2</span>
+<span class="tk-fn">console.log</span>(<span class="tk-str">"1+1"</span>);     <span class="tk-com">// 1+1</span></code></pre>
+									<div class="gc-output"><span class="gc-out-label">› النتيجة:</span><span class="gc-out-val">2
+1+1</span></div>
+								</div>
+								<div class="gc-compare-grid">
+									<div class="gc-mini-box"><strong>من غير تنصيص</strong><p>الكمبيوتر يحسب العملية ويطبع الناتج (<code class="gc-ic">2</code>).</p></div>
+									<div class="gc-mini-box"><strong>بين تنصيص <code class="gc-ic">" "</code></strong><p>الكمبيوتر يطبع الكلام زي ما هو (<code class="gc-ic">1+1</code>).</p></div>
+								</div>
+							</section>
+
+							<section class="gc-topic">
+								<div class="gc-topic-head"><span class="gc-topic-num">3</span><h4>الأرقام الكبيرة جدًا</h4></div>
+								<div class="gc-code-card">
+									<div class="gc-code-bar"><span class="gc-code-lang"><i></i>JS · الصيغة العلمية</span><div class="gc-code-actions"><button class="gc-btn-copy" type="button">نسخ</button><button class="gc-btn-try" type="button">جرّب في المحرر ▶</button></div></div>
+<pre dir="ltr"><code><span class="tk-fn">console.log</span>(<span class="tk-num">10000000000</span> * <span class="tk-num">10000000000</span>);</code></pre>
+									<div class="gc-output"><span class="gc-out-label">› النتيجة:</span><span class="gc-out-val">1e+20</span></div>
+								</div>
+								<p>الكمبيوتر مش هيكتب الرقم كله، هيعرضه بشكل مختصر: <code class="gc-ic">1e+20</code>. دا طبيعي ومش خطأ.</p>
+							</section>
+
+							<section class="gc-topic">
+								<div class="gc-topic-head"><span class="gc-topic-num">4</span><h4>ندمج النص مع الحساب</h4></div>
+								<p>بنستخدم <code class="gc-ic">+</code> عشان نوصّل نص بنص أو نص بحساب:</p>
+								<div class="gc-code-card">
+									<div class="gc-code-bar"><span class="gc-code-lang"><i></i>JS · دمج نص وحساب</span><div class="gc-code-actions"><button class="gc-btn-copy" type="button">نسخ</button><button class="gc-btn-try" type="button">جرّب في المحرر ▶</button></div></div>
+<pre dir="ltr"><code><span class="tk-fn">console.log</span>(<span class="tk-str">"Set of 2 coffees "</span> + (<span class="tk-num">250</span> * <span class="tk-num">2</span>) + <span class="tk-str">" codycoins"</span>);</code></pre>
+									<div class="gc-output"><span class="gc-out-label">› النتيجة:</span><span class="gc-out-val">Set of 2 coffees 500 codycoins</span></div>
+								</div>
+								<p>إزاي بنقرأ السطر دا؟</p>
+								<div class="gc-anatomy">
+									<div class="gc-anatomy-part"><code>"Set of 2 coffees "</code><span>نص أول (وفيه مسافة قبل علامة التنصيص الأخيرة).</span></div>
+									<div class="gc-anatomy-part"><code>+ (250 * 2) +</code><span>الحساب بين قوسين، الكمبيوتر هيحسبه ويطلّع <code class="gc-ic">500</code>.</span></div>
+									<div class="gc-anatomy-part"><code>" codycoins"</code><span>نص تاني (وفيه مسافة في أوله).</span></div>
+								</div>
+								<p>لاحظ المسافات: <code class="gc-ic">"Set of 2 coffees "</code> فيها مسافة قبل علامة التنصيص الأخيرة، وإلا الرقم هيلزق في الكلمة.</p>
+								<p>مثال تاني:</p>
+								<div class="gc-code-card">
+									<div class="gc-code-bar"><span class="gc-code-lang"><i></i>JS · مثال إضافي</span><div class="gc-code-actions"><button class="gc-btn-copy" type="button">نسخ</button><button class="gc-btn-try" type="button">جرّب في المحرر ▶</button></div></div>
+<pre dir="ltr"><code><span class="tk-fn">console.log</span>(<span class="tk-str">"Two muffins "</span> + (<span class="tk-num">320</span> * <span class="tk-num">2</span>) + <span class="tk-str">" codycoins"</span>);</code></pre>
+									<div class="gc-output"><span class="gc-out-label">› النتيجة:</span><span class="gc-out-val">Two muffins 640 codycoins</span></div>
+								</div>
+							</section>
+
+							<div class="gc-mistakes">
+								<h4>⚠️ أخطاء شائعة</h4>
+								<ul>
+									<li>نسيان علامة <code class="gc-ic">+</code> بين النص والحساب.</li>
+									<li>كتابة الحساب جوه التنصيص فيطبع كنص بدل ما يتحسب.</li>
+									<li>نسيان المسافات جوه النص.</li>
+								</ul>
+							</div>
+
+							<div class="gc-practice">
+								<div class="gc-practice-head"><h4>✏️ تدريب</h4></div>
+								<p class="gc-practice-prompt">خلّي الكمبيوتر يحسب <code class="gc-ic">2*5</code> ويعرض: <code class="gc-ic">The answer is 10.</code></p>
+								<div class="gc-practice-actions">
+									<button class="gc-reveal-btn" type="button">اكشف الحل 👀</button>
+								</div>
+								<div class="gc-practice-sol" hidden>
+									<div class="gc-code-card">
+										<div class="gc-code-bar"><span class="gc-code-lang"><i></i>الحل</span><div class="gc-code-actions"><button class="gc-btn-copy" type="button">نسخ</button><button class="gc-btn-try" type="button">جرّب في المحرر ▶</button></div></div>
+<pre dir="ltr"><code><span class="tk-fn">console.log</span>(<span class="tk-str">"The answer is "</span> + (<span class="tk-num">2</span>*<span class="tk-num">5</span>) + <span class="tk-str">"."</span>);</code></pre>
+									</div>
+								</div>
+							</div>
+						</div>
+						<footer class="gc-footer">
+							<button class="gc-done-btn" type="button" data-done-btn="2">☐ خلصت فهم الفصل</button>
+							<div class="gc-pager">
+								<button class="gc-page-btn" type="button" data-goto-gch="1">→ الفصل السابق</button>
+								<button class="gc-page-btn primary" type="button" data-goto-gch="3">الفصل التالي ←</button>
+							</div>
+						</footer>
+					</article>
+
+					<!-- ═══ CHAPTER 3 ═══ -->
+					<article class="guide-chapter" data-gch="3" hidden>
+						<header class="gc-header">
+							<div class="gc-header-top">
+								<div class="gc-badges"><span class="gc-badge">الفصل 03</span><span class="gc-badge">المتغيرات</span></div>
+								<button class="gc-jump-qa" type="button" data-jump-chapter="3">حل أسئلة الفصل ←</button>
+							</div>
+							<h3>الفصل 3: المتغيرات</h3>
+							<div class="gc-goal"><strong>🎯 هنتعلم إيه؟</strong><span>إزاي نخزّن قيمة في اسم ونستخدمها بعدين.</span></div>
+						</header>
+						<div class="gc-body">
+							<section class="gc-topic">
+								<div class="gc-topic-head"><span class="gc-topic-num">1</span><h4>يعني إيه متغير؟</h4></div>
+								<p>المتغير زي <strong>صندوق عليه اسم</strong>، بنحط فيه قيمة، ونقدر نغيّرها وقت ما نحب.</p>
+							</section>
+
+							<section class="gc-topic">
+								<div class="gc-topic-head"><span class="gc-topic-num">2</span><h4>الإعلان والإسناد</h4></div>
+								<div class="gc-code-card">
+									<div class="gc-code-bar"><span class="gc-code-lang"><i></i>JS · إعلان ثم إسناد</span><div class="gc-code-actions"><button class="gc-btn-copy" type="button">نسخ</button><button class="gc-btn-try" type="button">جرّب في المحرر ▶</button></div></div>
+<pre dir="ltr"><code><span class="tk-kw">let</span> apple;       <span class="tk-com">// إعلان: عملنا صندوق اسمه apple</span>
+apple = <span class="tk-num">0</span>;       <span class="tk-com">// إسناد: حطينا فيه 0</span></code></pre>
+								</div>
+								<ul class="gc-list">
+									<li><code class="gc-ic">let</code> كلمة معناها "اعمل متغير جديد".</li>
+									<li><code class="gc-ic">=</code> هنا معناها "حط القيمة" مش "يساوي".</li>
+								</ul>
+							</section>
+
+							<section class="gc-topic">
+								<div class="gc-topic-head"><span class="gc-topic-num">3</span><h4>نغيّر القيمة</h4></div>
+								<div class="gc-code-card">
+									<div class="gc-code-bar"><span class="gc-code-lang"><i></i>JS · تحديث قيمة المتغير</span><div class="gc-code-actions"><button class="gc-btn-copy" type="button">نسخ</button><button class="gc-btn-try" type="button">جرّب في المحرر ▶</button></div></div>
+<pre dir="ltr"><code><span class="tk-kw">let</span> apple;
+apple = <span class="tk-num">0</span>;
+apple = apple + <span class="tk-num">5</span>;
+apple = apple + <span class="tk-num">8</span>;
+<span class="tk-fn">console.log</span>(apple);</code></pre>
+									<div class="gc-output"><span class="gc-out-label">› النتيجة:</span><span class="gc-out-val">13</span></div>
+								</div>
+								<p>نتتبعه خطوة خطوة:</p>
+								<div class="gc-table-wrap">
+									<table class="gc-table">
+										<thead><tr><th>السطر</th><th>قيمة <code class="gc-ic">apple</code></th></tr></thead>
+										<tbody>
+											<tr><td><code class="gc-ic">apple = 0;</code></td><td><strong>0</strong></td></tr>
+											<tr><td><code class="gc-ic">apple = apple + 5;</code></td><td><strong>5</strong> (خدنا القديم 0 وزودنا 5)</td></tr>
+											<tr><td><code class="gc-ic">apple = apple + 8;</code></td><td><strong>13</strong> (خدنا القديم 5 وزودنا 8)</td></tr>
+										</tbody>
+									</table>
+								</div>
+								<p>السطر <code class="gc-ic">apple = apple + 5;</code> معناه: خد القيمة الحالية، زوّد عليها 5، وارجّعها في المتغير.</p>
+							</section>
+
+							<section class="gc-topic">
+								<div class="gc-topic-head"><span class="gc-topic-num">4</span><h4>نطبع المتغير</h4></div>
+								<div class="gc-code-card">
+									<div class="gc-code-bar"><span class="gc-code-lang"><i></i>JS · متغير مقابل نص</span><div class="gc-code-actions"><button class="gc-btn-copy" type="button">نسخ</button><button class="gc-btn-try" type="button">جرّب في المحرر ▶</button></div></div>
+<pre dir="ltr"><code><span class="tk-kw">let</span> fish = <span class="tk-num">20</span>;
+<span class="tk-fn">console.log</span>(fish);     <span class="tk-com">// 20  (قيمة المتغير)</span>
+<span class="tk-fn">console.log</span>(<span class="tk-str">"fish"</span>);   <span class="tk-com">// fish (كلمة fish نفسها)</span></code></pre>
+									<div class="gc-output"><span class="gc-out-label">› النتيجة:</span><span class="gc-out-val">20
+fish</span></div>
+								</div>
+								<div class="gc-compare-grid">
+									<div class="gc-mini-box"><strong>من غير تنصيص</strong><p>بيطبع اللي جوه المتغير (<code class="gc-ic">20</code>).</p></div>
+									<div class="gc-mini-box"><strong>بين تنصيص</strong><p>بيطبع الكلمة نفسها (<code class="gc-ic">fish</code>).</p></div>
+								</div>
+							</section>
+
+							<section class="gc-topic">
+								<div class="gc-topic-head"><span class="gc-topic-num">5</span><h4>الإعلان لوحده مبيطبعش حاجة</h4></div>
+								<div class="gc-code-card">
+									<div class="gc-code-bar"><span class="gc-code-lang"><i></i>JS · إعلان بدون طباعة</span><div class="gc-code-actions"><button class="gc-btn-copy" type="button">نسخ</button><button class="gc-btn-try" type="button">جرّب في المحرر ▶</button></div></div>
+<pre dir="ltr"><code><span class="tk-kw">let</span> number;</code></pre>
+									<div class="gc-output"><span class="gc-out-label">› النتيجة:</span><span class="gc-out-empty">لا تظهر نتيجة — لأننا عملنا الصندوق بس ومطبعناش حاجة.</span></div>
+								</div>
+							</section>
+
+							<div class="gc-mistakes">
+								<h4>⚠️ أخطاء شائعة</h4>
+								<ul>
+									<li>كتابة اسم المتغير بشكل مختلف: <code class="gc-ic">Apple</code> غير <code class="gc-ic">apple</code>.</li>
+									<li>استخدام المتغير قبل ما نعلنه بـ <code class="gc-ic">let</code>.</li>
+								</ul>
+							</div>
+
+							<div class="gc-practice">
+								<div class="gc-practice-head"><h4>✏️ تدريب</h4></div>
+								<p class="gc-practice-prompt">أعلن المتغير <code class="gc-ic">allowance</code>، حط فيه <code class="gc-ic">700</code>، زوّد عليه <code class="gc-ic">1500</code>، واطبعه.</p>
+								<div class="gc-practice-actions">
+									<button class="gc-reveal-btn" type="button">اكشف الحل 👀</button>
+								</div>
+								<div class="gc-practice-sol" hidden>
+									<div class="gc-code-card">
+										<div class="gc-code-bar"><span class="gc-code-lang"><i></i>الحل</span><div class="gc-code-actions"><button class="gc-btn-copy" type="button">نسخ</button><button class="gc-btn-try" type="button">جرّب في المحرر ▶</button></div></div>
+<pre dir="ltr"><code><span class="tk-kw">let</span> allowance;
+allowance = <span class="tk-num">700</span>;
+allowance = allowance + <span class="tk-num">1500</span>;
+<span class="tk-fn">console.log</span>(allowance);</code></pre>
+										<div class="gc-output"><span class="gc-out-label">› النتيجة:</span><span class="gc-out-val">2200</span></div>
+									</div>
+								</div>
+							</div>
+						</div>
+						<footer class="gc-footer">
+							<button class="gc-done-btn" type="button" data-done-btn="3">☐ خلصت فهم الفصل</button>
+							<div class="gc-pager">
+								<button class="gc-page-btn" type="button" data-goto-gch="2">→ الفصل السابق</button>
+								<button class="gc-page-btn primary" type="button" data-goto-gch="4">الفصل التالي ←</button>
+							</div>
+						</footer>
+					</article>
+
+					<!-- ═══ CHAPTER 4 (REVIEW) ═══ -->
+					<article class="guide-chapter" data-gch="4" hidden>
+						<header class="gc-header">
+							<div class="gc-header-top">
+								<div class="gc-badges"><span class="gc-badge">الفصل 04</span><span class="gc-badge review">مراجعة الفهم (1 إلى 3)</span></div>
+								<button class="gc-jump-qa" type="button" data-jump-chapter="4">حل أسئلة الفصل ←</button>
+							</div>
+							<h3>الفصل 4: مراجعة الفهم (1 إلى 3)</h3>
+							<div class="gc-goal"><strong>🎯 هنتعلم إيه؟</strong><span>الفصل دا مفيهوش جديد، دا تجميع لكل اللي فات. اتأكد إنك فاهم النقط دي.</span></div>
+						</header>
+						<div class="gc-body">
+							<div class="gc-checklist">
+								<h4>✅ نقط المراجعة الأساسية</h4>
+								<ul>
+									<li><span>✅</span><span><code class="gc-ic">console.log("نص");</code> بيطبع نص.</span></li>
+									<li><span>✅</span><span><code class="gc-ic">//</code> بيعمل تعليق (سطر بيتجاهله الكمبيوتر).</span></li>
+									<li><span>✅</span><span>من غير تنصيص الكمبيوتر يحسب، وبين تنصيص يطبع.</span></li>
+									<li><span>✅</span><span><code class="gc-ic">let</code> بتعمل متغير، و <code class="gc-ic">=</code> بتحط فيه قيمة.</span></li>
+									<li><span>✅</span><span>رمز الضرب هو <code class="gc-ic">*</code>.</span></li>
+								</ul>
+							</div>
+
+							<section class="gc-topic">
+								<div class="gc-topic-head"><span class="gc-topic-num">★</span><h4>أمثلة تجمع كل حاجة</h4></div>
+								<div class="gc-code-card">
+									<div class="gc-code-bar"><span class="gc-code-lang"><i></i>JS · تعليق وطباعة</span><div class="gc-code-actions"><button class="gc-btn-copy" type="button">نسخ</button><button class="gc-btn-try" type="button">جرّب في المحرر ▶</button></div></div>
+<pre dir="ltr"><code><span class="tk-com">//Write the program on the line below.</span>
+<span class="tk-fn">console.log</span>(<span class="tk-str">"Good evening"</span>);</code></pre>
+									<div class="gc-output"><span class="gc-out-label">› النتيجة:</span><span class="gc-out-val">Good evening</span></div>
+								</div>
+
+								<div class="gc-code-card">
+									<div class="gc-code-bar"><span class="gc-code-lang"><i></i>JS · دمج نص وحساب</span><div class="gc-code-actions"><button class="gc-btn-copy" type="button">نسخ</button><button class="gc-btn-try" type="button">جرّب في المحرر ▶</button></div></div>
+<pre dir="ltr"><code><span class="tk-fn">console.log</span>(<span class="tk-str">"Bread and coffee for "</span> + (<span class="tk-num">200</span> + <span class="tk-num">150</span>) + <span class="tk-str">" codycoins"</span>);</code></pre>
+									<div class="gc-output"><span class="gc-out-label">› النتيجة:</span><span class="gc-out-val">Bread and coffee for 350 codycoins</span></div>
+								</div>
+
+								<div class="gc-code-card">
+									<div class="gc-code-bar"><span class="gc-code-lang"><i></i>JS · متغير وتحديث</span><div class="gc-code-actions"><button class="gc-btn-copy" type="button">نسخ</button><button class="gc-btn-try" type="button">جرّب في المحرر ▶</button></div></div>
+<pre dir="ltr"><code><span class="tk-kw">let</span> num;
+num = <span class="tk-num">2</span>;
+num = num + <span class="tk-num">8</span>;
+<span class="tk-fn">console.log</span>(num);</code></pre>
+									<div class="gc-output"><span class="gc-out-label">› النتيجة:</span><span class="gc-out-val">10</span></div>
+								</div>
+							</section>
+						</div>
+						<footer class="gc-footer">
+							<button class="gc-done-btn" type="button" data-done-btn="4">☐ خلصت فهم الفصل</button>
+							<div class="gc-pager">
+								<button class="gc-page-btn" type="button" data-goto-gch="3">→ الفصل السابق</button>
+								<button class="gc-page-btn primary" type="button" data-goto-gch="5">الفصل التالي ←</button>
+							</div>
+						</footer>
+					</article>
+
+					<!-- ═══ CHAPTER 5 ═══ -->
+					<article class="guide-chapter" data-gch="5" hidden>
+						<header class="gc-header">
+							<div class="gc-header-top">
+								<div class="gc-badges"><span class="gc-badge">الفصل 05</span><span class="gc-badge">الشروط</span></div>
+								<button class="gc-jump-qa" type="button" data-jump-chapter="5">حل أسئلة الفصل ←</button>
+							</div>
+							<h3>الفصل 5: جملة <code dir="ltr" style="color:#c4b5fd">if</code></h3>
+							<div class="gc-goal"><strong>🎯 هنتعلم إيه؟</strong><span>إزاي الكمبيوتر ياخد قرار: "لو الشرط اتحقق نفّذ، ولو لأ متنفذش".</span></div>
+						</header>
+						<div class="gc-body">
+							<section class="gc-topic">
+								<div class="gc-topic-head"><span class="gc-topic-num">1</span><h4>الفكرة</h4></div>
+								<p><code class="gc-ic">if</code> معناها "لو". زي ما نقول: لو درجتك في العلوم 100 يبقى تاخد مصروف زيادة.</p>
+								<div class="gc-code-card">
+									<div class="gc-code-bar"><span class="gc-code-lang"><i></i>JS · مثال شرط if</span><div class="gc-code-actions"><button class="gc-btn-copy" type="button">نسخ</button><button class="gc-btn-try" type="button">جرّب في المحرر ▶</button></div></div>
+<pre dir="ltr"><code><span class="tk-kw">let</span> science = <span class="tk-num">100</span>;
+<span class="tk-kw">if</span> (science == <span class="tk-num">100</span>) {
+  <span class="tk-fn">console.log</span>(<span class="tk-str">"Increased allowance!"</span>);
+}</code></pre>
+									<div class="gc-output"><span class="gc-out-label">› النتيجة:</span><span class="gc-out-val">Increased allowance!</span></div>
+								</div>
+								<p>الشكل العام:</p>
+								<div class="gc-code-card">
+									<div class="gc-code-bar"><span class="gc-code-lang"><i></i>قالب عام</span><div class="gc-code-actions"><button class="gc-btn-copy" type="button">نسخ</button></div></div>
+<pre dir="ltr"><code><span class="tk-kw">if</span> (الشرط) {
+  الكود اللي هيتنفذ لو الشرط صح
+}</code></pre>
+								</div>
+								<ul class="gc-list">
+									<li>بين القوسين <code class="gc-ic">( )</code> بنكتب الشرط.</li>
+									<li>بين الأقواس <code class="gc-ic">{ }</code> بنكتب الكود اللي هيتنفذ.</li>
+									<li>لو الشرط مش صح، الكمبيوتر بيعدّي الكود اللي جوه <code class="gc-ic">{ }</code> ومبينفذوش.</li>
+								</ul>
+							</section>
+
+							<section class="gc-topic">
+								<div class="gc-topic-head"><span class="gc-topic-num">2</span><h4>الفرق بين <code class="gc-ic">=</code> و <code class="gc-ic">==</code></h4></div>
+								<div class="gc-compare-grid">
+									<div class="gc-mini-box"><strong><code class="gc-ic">=</code> معناها حط قيمة</strong><p>مثال: <code class="gc-ic">science = 80;</code></p></div>
+									<div class="gc-mini-box"><strong><code class="gc-ic">==</code> معناها هل يساوي؟ (مقارنة)</strong><p>مثال: <code class="gc-ic">science == 100</code></p></div>
+								</div>
+							</section>
+
+							<section class="gc-topic">
+								<div class="gc-topic-head"><span class="gc-topic-num">3</span><h4><code class="gc-ic">true</code> و <code class="gc-ic">false</code></h4></div>
+								<p>أي مقارنة نتيجتها واحدة من اتنين بس: <code class="gc-ic">true</code> (صح) أو <code class="gc-ic">false</code> (غلط).</p>
+								<div class="gc-code-card">
+									<div class="gc-code-bar"><span class="gc-code-lang"><i></i>JS · نتيجة المقارنة</span><div class="gc-code-actions"><button class="gc-btn-copy" type="button">نسخ</button><button class="gc-btn-try" type="button">جرّب في المحرر ▶</button></div></div>
+<pre dir="ltr"><code><span class="tk-kw">let</span> math = <span class="tk-num">80</span>;
+<span class="tk-fn">console.log</span>(math == <span class="tk-num">80</span>);   <span class="tk-com">// true</span>
+<span class="tk-fn">console.log</span>(math == <span class="tk-num">60</span>);   <span class="tk-com">// false</span></code></pre>
+									<div class="gc-output"><span class="gc-out-label">› النتيجة:</span><span class="gc-out-val">true
+false</span></div>
+								</div>
+							</section>
+
+							<section class="gc-topic">
+								<div class="gc-topic-head"><span class="gc-topic-num">4</span><h4>نعلن المتغير ونحط قيمته في سطر واحد</h4></div>
+								<div class="gc-code-card">
+									<div class="gc-code-bar"><span class="gc-code-lang"><i></i>JS · اختصار الإعلان والإسناد</span><div class="gc-code-actions"><button class="gc-btn-copy" type="button">نسخ</button><button class="gc-btn-try" type="button">جرّب في المحرر ▶</button></div></div>
+<pre dir="ltr"><code><span class="tk-kw">let</span> fish = <span class="tk-num">0</span>;</code></pre>
+								</div>
+								<p>دا نفس <code class="gc-ic">let fish;</code> ثم <code class="gc-ic">fish = 0;</code> بس في سطر واحد. الاتنين صح.</p>
+							</section>
+
+							<section class="gc-topic">
+								<div class="gc-topic-head"><span class="gc-topic-num">5</span><h4>مثال كامل</h4></div>
+								<div class="gc-code-card">
+									<div class="gc-code-bar"><span class="gc-code-lang"><i></i>JS · مكافأة الرياضيات</span><div class="gc-code-actions"><button class="gc-btn-copy" type="button">نسخ</button><button class="gc-btn-try" type="button">جرّب في المحرر ▶</button></div></div>
+<pre dir="ltr"><code><span class="tk-kw">let</span> math = <span class="tk-num">100</span>;
+<span class="tk-kw">if</span> (math == <span class="tk-num">100</span>) {
+  <span class="tk-fn">console.log</span>(<span class="tk-str">"Get a reward"</span>);
+}</code></pre>
+									<div class="gc-output"><span class="gc-out-label">› النتيجة:</span><span class="gc-out-val">Get a reward</span></div>
+								</div>
+								<p>لو غيّرنا <code class="gc-ic">let math = 50;</code> مفيش حاجة هتظهر، لأن الشرط بقى <code class="gc-ic">false</code>.</p>
+							</section>
+
+							<div class="gc-mistakes">
+								<h4>⚠️ أخطاء شائعة</h4>
+								<ul>
+									<li>كتابة <code class="gc-ic">=</code> بدل <code class="gc-ic">==</code> جوه الشرط.</li>
+									<li>نسيان الأقواس <code class="gc-ic">{ }</code>.</li>
+									<li>كتابة <code class="gc-ic">if</code> بحرف كبير <code class="gc-ic">If</code>.</li>
+								</ul>
+							</div>
+
+							<div class="gc-practice">
+								<div class="gc-practice-head"><h4>✏️ تدريب</h4></div>
+								<p class="gc-practice-prompt">اعلن المتغير <code class="gc-ic">science</code> وحط فيه <code class="gc-ic">100</code>، ولو بيساوي <code class="gc-ic">100</code> اطبع <code class="gc-ic">Increased allowance!</code></p>
+								<div class="gc-practice-actions"><button class="gc-reveal-btn" type="button">اكشف الحل 👀</button></div>
+								<div class="gc-practice-sol" hidden>
+									<div class="gc-code-card">
+										<div class="gc-code-bar"><span class="gc-code-lang"><i></i>الحل</span><div class="gc-code-actions"><button class="gc-btn-copy" type="button">نسخ</button><button class="gc-btn-try" type="button">جرّب في المحرر ▶</button></div></div>
+<pre dir="ltr"><code><span class="tk-kw">let</span> science = <span class="tk-num">100</span>;
+<span class="tk-kw">if</span> (science == <span class="tk-num">100</span>) {
+  <span class="tk-fn">console.log</span>(<span class="tk-str">"Increased allowance!"</span>);
+}</code></pre>
+									</div>
+								</div>
+							</div>
+						</div>
+						<footer class="gc-footer">
+							<button class="gc-done-btn" type="button" data-done-btn="5">☐ خلصت فهم الفصل</button>
+							<div class="gc-pager">
+								<button class="gc-page-btn" type="button" data-goto-gch="4">→ الفصل السابق</button>
+								<button class="gc-page-btn primary" type="button" data-goto-gch="6">الفصل التالي ←</button>
+							</div>
+						</footer>
+					</article>
+
+					<!-- ═══ CHAPTER 6 ═══ -->
+					<article class="guide-chapter" data-gch="6" hidden>
+						<header class="gc-header">
+							<div class="gc-header-top">
+								<div class="gc-badges"><span class="gc-badge">الفصل 06</span><span class="gc-badge">if – else والمقارنات</span></div>
+								<button class="gc-jump-qa" type="button" data-jump-chapter="6">حل أسئلة الفصل ←</button>
+							</div>
+							<h3>الفصل 6: جمل <code dir="ltr" style="color:#c4b5fd">if – else</code></h3>
+							<div class="gc-goal"><strong>🎯 هنتعلم إيه؟</strong><span>نخلي الكمبيوتر يعمل حاجة لو الشرط صح، وحاجة تانية لو غلط. وكمان معاملات المقارنة.</span></div>
+						</header>
+						<div class="gc-body">
+							<section class="gc-topic">
+								<div class="gc-topic-head"><span class="gc-topic-num">1</span><h4><code class="gc-ic">else</code> (وإلا)</h4></div>
+								<p><code class="gc-ic">else</code> معناها "وإلا": لو الشرط مش اتحقق نفّذ الكود اللي بعدها.</p>
+								<div class="gc-code-card">
+									<div class="gc-code-bar"><span class="gc-code-lang"><i></i>JS · مثال البيض</span><div class="gc-code-actions"><button class="gc-btn-copy" type="button">نسخ</button><button class="gc-btn-try" type="button">جرّب في المحرر ▶</button></div></div>
+<pre dir="ltr"><code><span class="tk-kw">let</span> egg = <span class="tk-num">10</span>;
+<span class="tk-kw">if</span> (egg == <span class="tk-num">0</span>) {
+  <span class="tk-fn">console.log</span>(<span class="tk-str">"Let's go buy some."</span>);
+} <span class="tk-kw">else</span> {
+  <span class="tk-fn">console.log</span>(<span class="tk-str">"I still have some."</span>);
+}</code></pre>
+									<div class="gc-output"><span class="gc-out-label">› النتيجة:</span><span class="gc-out-val">I still have some.</span><span class="gc-out-empty">لأن egg مش بتساوي 0</span></div>
+								</div>
+								<p>قواعد <code class="gc-ic">else</code>:</p>
+								<ul class="gc-list">
+									<li>مبنكتبش جنبها شرط.</li>
+									<li>بتيجي دايمًا بعد <code class="gc-ic">if</code>.</li>
+									<li>بتتنفذ بس لو الشرط اللي قبلها غلط.</li>
+								</ul>
+								<div class="gc-code-card">
+									<div class="gc-code-bar"><span class="gc-code-lang"><i></i>JS · رقم الحظ</span><div class="gc-code-actions"><button class="gc-btn-copy" type="button">نسخ</button><button class="gc-btn-try" type="button">جرّب في المحرر ▶</button></div></div>
+<pre dir="ltr"><code><span class="tk-kw">let</span> num = <span class="tk-num">777</span>;
+<span class="tk-kw">if</span> (num == <span class="tk-num">777</span>) {
+  <span class="tk-fn">console.log</span>(<span class="tk-str">"Lucky"</span>);
+} <span class="tk-kw">else</span> {
+  <span class="tk-fn">console.log</span>(<span class="tk-str">"Better luck next time"</span>);
+}</code></pre>
+									<div class="gc-output"><span class="gc-out-label">› النتيجة:</span><span class="gc-out-val">Lucky</span></div>
+								</div>
+							</section>
+
+							<section class="gc-topic">
+								<div class="gc-topic-head"><span class="gc-topic-num">2</span><h4>معاملات المقارنة</h4></div>
+								<p>غير <code class="gc-ic">==</code> فيه رموز تانية بنقارن بيها:</p>
+								<div class="gc-anatomy">
+									<div class="gc-anatomy-part"><code>&lt;</code><span>أصغر من</span></div>
+									<div class="gc-anatomy-part"><code>&gt;</code><span>أكبر من</span></div>
+									<div class="gc-anatomy-part"><code>&lt;=</code><span>أصغر من أو يساوي</span></div>
+									<div class="gc-anatomy-part"><code>&gt;=</code><span>أكبر من أو يساوي</span></div>
+								</div>
+								<div class="gc-code-card">
+									<div class="gc-code-bar"><span class="gc-code-lang"><i></i>JS · مثال 1: الواجب</span><div class="gc-code-actions"><button class="gc-btn-copy" type="button">نسخ</button><button class="gc-btn-try" type="button">جرّب في المحرر ▶</button></div></div>
+<pre dir="ltr"><code><span class="tk-kw">let</span> math = <span class="tk-num">30</span>;
+<span class="tk-kw">if</span> (math &lt;= <span class="tk-num">50</span>) {
+  <span class="tk-fn">console.log</span>(<span class="tk-str">"Add homework"</span>);
+} <span class="tk-kw">else</span> {
+  <span class="tk-fn">console.log</span>(<span class="tk-str">"No homework!"</span>);
+}</code></pre>
+									<div class="gc-output"><span class="gc-out-label">› النتيجة:</span><span class="gc-out-val">Add homework</span><span class="gc-out-empty">لأن 30 أصغر من 50</span></div>
+								</div>
+								<div class="gc-code-card">
+									<div class="gc-code-bar"><span class="gc-code-lang"><i></i>JS · مثال 2: القفز</span><div class="gc-code-actions"><button class="gc-btn-copy" type="button">نسخ</button><button class="gc-btn-try" type="button">جرّب في المحرر ▶</button></div></div>
+<pre dir="ltr"><code><span class="tk-kw">let</span> age = <span class="tk-num">15</span>;
+<span class="tk-kw">if</span> (age &gt;= <span class="tk-num">60</span>) {
+  <span class="tk-fn">console.log</span>(<span class="tk-str">"Cannot jump"</span>);
+} <span class="tk-kw">else</span> {
+  <span class="tk-fn">console.log</span>(<span class="tk-str">"Can jump"</span>);
+}</code></pre>
+									<div class="gc-output"><span class="gc-out-label">› النتيجة:</span><span class="gc-out-val">Can jump</span><span class="gc-out-empty">لأن 15 مش أكبر من أو تساوي 60</span></div>
+								</div>
+								<div class="gc-code-card">
+									<div class="gc-code-bar"><span class="gc-code-lang"><i></i>JS · مثال 3: الدخول</span><div class="gc-code-actions"><button class="gc-btn-copy" type="button">نسخ</button><button class="gc-btn-try" type="button">جرّب في المحرر ▶</button></div></div>
+<pre dir="ltr"><code><span class="tk-kw">let</span> age = <span class="tk-num">15</span>;
+<span class="tk-kw">if</span> (age &lt;= <span class="tk-num">16</span>) {
+  <span class="tk-fn">console.log</span>(<span class="tk-str">"No entry"</span>);
+} <span class="tk-kw">else</span> {
+  <span class="tk-fn">console.log</span>(<span class="tk-str">"Entry allowed"</span>);
+}</code></pre>
+									<div class="gc-output"><span class="gc-out-label">› النتيجة:</span><span class="gc-out-val">No entry</span></div>
+								</div>
+								<p>الشروط اللي في أسئلة المنصة:</p>
+								<ul class="gc-list">
+									<li><code class="gc-ic">word &gt;= 70</code> ← <code class="gc-ic">pass</code> ولا <code class="gc-ic">fail</code>.</li>
+									<li><code class="gc-ic">height &gt; 130</code> ← <code class="gc-ic">can ride</code> ولا <code class="gc-ic">cannot ride</code>.</li>
+									<li><code class="gc-ic">height &lt; 80</code> ← <code class="gc-ic">cannot ride</code> ولا <code class="gc-ic">can ride</code>.</li>
+								</ul>
+								<div class="guide-bento-note">💡 حيلة: اقرا السؤال وترجم الكلمات لرمز. "أكبر من 130" = <code class="gc-ic">&gt; 130</code>، "أصغر من أو تساوي 50" = <code class="gc-ic">&lt;= 50</code>.</div>
+							</section>
+
+							<div class="gc-mistakes">
+								<h4>⚠️ أخطاء شائعة</h4>
+								<ul>
+									<li>كتابة <code class="gc-ic">=&lt;</code> بدل <code class="gc-ic">&lt;=</code> (الصح إن علامة <code class="gc-ic">=</code> تيجي بعد <code class="gc-ic">&lt;</code> أو <code class="gc-ic">&gt;</code>).</li>
+									<li>كتابة شرط جنب <code class="gc-ic">else</code>.</li>
+									<li>الخلط بين <code class="gc-ic">&gt;</code> و <code class="gc-ic">&gt;=</code>: عدد <code class="gc-ic">70</code> داخل في <code class="gc-ic">&gt;= 70</code> لكن مش داخل في <code class="gc-ic">&gt; 70</code>.</li>
+								</ul>
+							</div>
+
+							<div class="gc-practice">
+								<div class="gc-practice-head"><h4>✏️ تدريب</h4></div>
+								<p class="gc-practice-prompt">لو <code class="gc-ic">age</code> أكبر من أو تساوي <code class="gc-ic">60</code> اطبع <code class="gc-ic">Cannot jump</code>، وإلا اطبع <code class="gc-ic">Can jump</code>.</p>
+								<div class="gc-practice-actions"><button class="gc-reveal-btn" type="button">اكشف الحل 👀</button></div>
+								<div class="gc-practice-sol" hidden>
+									<div class="gc-code-card">
+										<div class="gc-code-bar"><span class="gc-code-lang"><i></i>الحل</span><div class="gc-code-actions"><button class="gc-btn-copy" type="button">نسخ</button><button class="gc-btn-try" type="button">جرّب في المحرر ▶</button></div></div>
+<pre dir="ltr"><code><span class="tk-kw">let</span> age = <span class="tk-num">15</span>;
+<span class="tk-kw">if</span> (age &gt;= <span class="tk-num">60</span>) {
+  <span class="tk-fn">console.log</span>(<span class="tk-str">"Cannot jump"</span>);
+} <span class="tk-kw">else</span> {
+  <span class="tk-fn">console.log</span>(<span class="tk-str">"Can jump"</span>);
+}</code></pre>
+									</div>
+								</div>
+							</div>
+						</div>
+						<footer class="gc-footer">
+							<button class="gc-done-btn" type="button" data-done-btn="6">☐ خلصت فهم الفصل</button>
+							<div class="gc-pager">
+								<button class="gc-page-btn" type="button" data-goto-gch="5">→ الفصل السابق</button>
+								<button class="gc-page-btn primary" type="button" data-goto-gch="7">الفصل التالي ←</button>
+							</div>
+						</footer>
+					</article>
+
+					<!-- ═══ CHAPTER 7 ═══ -->
+					<article class="guide-chapter" data-gch="7" hidden>
+						<header class="gc-header">
+							<div class="gc-header-top">
+								<div class="gc-badges"><span class="gc-badge">الفصل 07</span><span class="gc-badge">شروط متعددة</span></div>
+								<button class="gc-jump-qa" type="button" data-jump-chapter="7">حل أسئلة الفصل ←</button>
+							</div>
+							<h3>الفصل 7: <code dir="ltr" style="color:#c4b5fd">else if</code></h3>
+							<div class="gc-goal"><strong>🎯 هنتعلم إيه؟</strong><span>لما يكون عندنا أكتر من احتمالين.</span></div>
+						</header>
+						<div class="gc-body">
+							<section class="gc-topic">
+								<div class="gc-topic-head"><span class="gc-topic-num">1</span><h4>الفكرة</h4></div>
+								<p><code class="gc-ic">else if</code> معناها "وإلا لو". بنستخدمها لما نحتاج نتحقق من أكتر من شرط.</p>
+								<div class="gc-code-card">
+									<div class="gc-code-bar"><span class="gc-code-lang"><i></i>JS · الجوائز الخمسة</span><div class="gc-code-actions"><button class="gc-btn-copy" type="button">نسخ</button><button class="gc-btn-try" type="button">جرّب في المحرر ▶</button></div></div>
+<pre dir="ltr"><code><span class="tk-kw">let</span> num = <span class="tk-num">10</span>;
+<span class="tk-kw">if</span> (num == <span class="tk-num">1</span>) {
+  <span class="tk-fn">console.log</span>(<span class="tk-str">"New bicycle"</span>);
+} <span class="tk-kw">else if</span> (num == <span class="tk-num">2</span>) {
+  <span class="tk-fn">console.log</span>(<span class="tk-str">"Pair of tickets to the aquarium"</span>);
+} <span class="tk-kw">else if</span> (num == <span class="tk-num">3</span>) {
+  <span class="tk-fn">console.log</span>(<span class="tk-str">"10 bags of potato chips"</span>);
+} <span class="tk-kw">else if</span> (num == <span class="tk-num">4</span>) {
+  <span class="tk-fn">console.log</span>(<span class="tk-str">"Illustrated book of sea creatures"</span>);
+} <span class="tk-kw">else</span> {
+  <span class="tk-fn">console.log</span>(<span class="tk-str">"Stickers"</span>);
+}</code></pre>
+									<div class="gc-output"><span class="gc-out-label">› النتيجة:</span><span class="gc-out-val">Stickers</span><span class="gc-out-empty">لأن num = 10 ومفيش شرط اتحقق، فاتنفذت else</span></div>
+								</div>
+							</section>
+
+							<section class="gc-topic">
+								<div class="gc-topic-head"><span class="gc-topic-num">2</span><h4>الترتيب مهم</h4></div>
+								<div class="gc-anatomy">
+									<div class="gc-anatomy-part"><code>if (...)</code><span>مرة واحدة في الأول.</span></div>
+									<div class="gc-anatomy-part"><code>else if (...)</code><span>كام واحدة تحبهم في النص (وكل واحدة ليها شرط).</span></div>
+									<div class="gc-anatomy-part"><code>else</code><span>مرة واحدة في الآخر (من غير شرط)، وهي اختيارية.</span></div>
+								</div>
+							</section>
+
+							<section class="gc-topic">
+								<div class="gc-topic-head"><span class="gc-topic-num">3</span><h4>أهم قاعدة</h4></div>
+								<p>الكمبيوتر بيشوف الشروط <strong>من فوق لتحت</strong>، وأول شرط يتحقق هو اللي بيتنفذ وباقي الشروط بيتجاهلها.</p>
+							</section>
+
+							<section class="gc-topic">
+								<div class="gc-topic-head"><span class="gc-topic-num">4</span><h4>أمثلة من المنهج</h4></div>
+								<div class="gc-code-card">
+									<div class="gc-code-bar"><span class="gc-code-lang"><i></i>JS · الخصومات</span><div class="gc-code-actions"><button class="gc-btn-copy" type="button">نسخ</button><button class="gc-btn-try" type="button">جرّب في المحرر ▶</button></div></div>
+<pre dir="ltr"><code><span class="tk-kw">let</span> people = <span class="tk-num">3</span>;
+<span class="tk-kw">if</span> (people == <span class="tk-num">2</span>) {
+  <span class="tk-fn">console.log</span>(<span class="tk-str">"10% off"</span>);
+} <span class="tk-kw">else if</span> (people &gt;= <span class="tk-num">3</span>) {
+  <span class="tk-fn">console.log</span>(<span class="tk-str">"20% off"</span>);
+} <span class="tk-kw">else</span> {
+  <span class="tk-fn">console.log</span>(<span class="tk-str">"Retail price"</span>);
+}</code></pre>
+									<div class="gc-output"><span class="gc-out-label">› النتيجة:</span><span class="gc-out-val">20% off</span></div>
+								</div>
+								<div class="gc-code-card">
+									<div class="gc-code-bar"><span class="gc-code-lang"><i></i>JS · مخزون البيض</span><div class="gc-code-actions"><button class="gc-btn-copy" type="button">نسخ</button><button class="gc-btn-try" type="button">جرّب في المحرر ▶</button></div></div>
+<pre dir="ltr"><code><span class="tk-kw">let</span> egg = <span class="tk-num">5</span>;
+<span class="tk-kw">if</span> (egg == <span class="tk-num">0</span>) {
+  <span class="tk-fn">console.log</span>(<span class="tk-str">"No stock"</span>);
+} <span class="tk-kw">else if</span> (egg &lt;= <span class="tk-num">3</span>) {
+  <span class="tk-fn">console.log</span>(<span class="tk-str">"Low stock"</span>);
+} <span class="tk-kw">else</span> {
+  <span class="tk-fn">console.log</span>(<span class="tk-str">"In stock"</span>);
+}</code></pre>
+									<div class="gc-output"><span class="gc-out-label">› النتيجة:</span><span class="gc-out-val">In stock</span></div>
+								</div>
+								<p>ليه؟ <code class="gc-ic">egg = 5</code>: مش <code class="gc-ic">0</code>، ومش أصغر من أو تساوي <code class="gc-ic">3</code>، يبقى <code class="gc-ic">else</code>.</p>
+							</section>
+
+							<div class="gc-mistakes">
+								<h4>⚠️ أخطاء شائعة</h4>
+								<ul>
+									<li>كتابة <code class="gc-ic">else if</code> من غير شرط.</li>
+									<li>كتابة <code class="gc-ic">else</code> وجنبها شرط.</li>
+									<li>وضع <code class="gc-ic">else if</code> قبل <code class="gc-ic">if</code>.</li>
+								</ul>
+							</div>
+
+							<div class="gc-practice">
+								<div class="gc-practice-head"><h4>✏️ تدريب</h4></div>
+								<p class="gc-practice-prompt">لو <code class="gc-ic">num = 2</code> اطبع <code class="gc-ic">Two</code> (كجزء مكمل بعد <code class="gc-ic">if</code>).</p>
+								<div class="gc-practice-actions"><button class="gc-reveal-btn" type="button">اكشف الحل 👀</button></div>
+								<div class="gc-practice-sol" hidden>
+									<div class="gc-code-card">
+										<div class="gc-code-bar"><span class="gc-code-lang"><i></i>الحل</span><div class="gc-code-actions"><button class="gc-btn-copy" type="button">نسخ</button><button class="gc-btn-try" type="button" data-run-code='let num = 2;\nif (num == 1) {\n  console.log("One");\n} else if (num == 2) {\n  console.log("Two");\n}'>جرّب في المحرر ▶</button></div></div>
+<pre dir="ltr"><code><span class="tk-kw">else if</span> (num == <span class="tk-num">2</span>){<span class="tk-fn">console.log</span>(<span class="tk-str">"Two"</span>)};</code></pre>
+									</div>
+								</div>
+							</div>
+						</div>
+						<footer class="gc-footer">
+							<button class="gc-done-btn" type="button" data-done-btn="7">☐ خلصت فهم الفصل</button>
+							<div class="gc-pager">
+								<button class="gc-page-btn" type="button" data-goto-gch="6">→ الفصل السابق</button>
+								<button class="gc-page-btn primary" type="button" data-goto-gch="8">الفصل التالي ←</button>
+							</div>
+						</footer>
+					</article>
+
+					<!-- ═══ CHAPTER 8 (REVIEW) ═══ -->
+					<article class="guide-chapter" data-gch="8" hidden>
+						<header class="gc-header">
+							<div class="gc-header-top">
+								<div class="gc-badges"><span class="gc-badge">الفصل 08</span><span class="gc-badge review">مراجعة الفهم (5 إلى 7)</span></div>
+								<button class="gc-jump-qa" type="button" data-jump-chapter="8">حل أسئلة الفصل ←</button>
+							</div>
+							<h3>الفصل 8: مراجعة الفهم (5 إلى 7)</h3>
+							<div class="gc-goal"><strong>🎯 هنتعلم إيه؟</strong><span>تجميع لـ <code dir="ltr">if</code> و <code dir="ltr">else</code> و <code dir="ltr">else if</code> وأسئلة <code dir="ltr">true / false</code>.</span></div>
+						</header>
+						<div class="gc-body">
+							<div class="gc-checklist">
+								<h4>✅ نقط المراجعة</h4>
+								<ul>
+									<li><span>✅</span><span><code class="gc-ic">if</code> ← لو الشرط صح نفّذ.</span></li>
+									<li><span>✅</span><span><code class="gc-ic">else</code> ← وإلا.</span></li>
+									<li><span>✅</span><span><code class="gc-ic">else if</code> ← وإلا لو (شرط تاني).</span></li>
+									<li><span>✅</span><span><code class="gc-ic">==</code> للمقارنة و <code class="gc-ic">=</code> لإسناد قيمة.</span></li>
+									<li><span>✅</span><span>المقارنة نتيجتها <code class="gc-ic">true</code> أو <code class="gc-ic">false</code>.</span></li>
+								</ul>
+							</div>
+
+							<section class="gc-topic">
+								<div class="gc-topic-head"><span class="gc-topic-num">★</span><h4>مثال يجمع كل حاجة</h4></div>
+								<div class="gc-code-card">
+									<div class="gc-code-bar"><span class="gc-code-lang"><i></i>JS · نتيجة الاختبار</span><div class="gc-code-actions"><button class="gc-btn-copy" type="button">نسخ</button><button class="gc-btn-try" type="button">جرّب في المحرر ▶</button></div></div>
+<pre dir="ltr"><code><span class="tk-kw">let</span> test = <span class="tk-num">77</span>;
+<span class="tk-kw">if</span> (test == <span class="tk-num">100</span>) {
+  <span class="tk-fn">console.log</span>(<span class="tk-str">"Perfect score"</span>);
+} <span class="tk-kw">else if</span> (test &gt;= <span class="tk-num">75</span>) {
+  <span class="tk-fn">console.log</span>(<span class="tk-str">"Pass"</span>);
+} <span class="tk-kw">else</span> {
+  <span class="tk-fn">console.log</span>(<span class="tk-str">"Make-up exam"</span>);
+}</code></pre>
+									<div class="gc-output"><span class="gc-out-label">› النتيجة:</span><span class="gc-out-val">Pass</span></div>
+								</div>
+
+								<p>سؤال <code class="gc-ic">true/false</code>:</p>
+								<div class="gc-code-card">
+									<div class="gc-code-bar"><span class="gc-code-lang"><i></i>JS · سؤال صح/غلط</span><div class="gc-code-actions"><button class="gc-btn-copy" type="button">نسخ</button><button class="gc-btn-try" type="button">جرّب في المحرر ▶</button></div></div>
+<pre dir="ltr"><code><span class="tk-kw">let</span> science = <span class="tk-num">80</span>;
+<span class="tk-fn">console.log</span>(science == <span class="tk-num">60</span>);</code></pre>
+									<div class="gc-output"><span class="gc-out-label">› النتيجة:</span><span class="gc-out-val">false</span></div>
+								</div>
+							</section>
+						</div>
+						<footer class="gc-footer">
+							<button class="gc-done-btn" type="button" data-done-btn="8">☐ خلصت فهم الفصل</button>
+							<div class="gc-pager">
+								<button class="gc-page-btn" type="button" data-goto-gch="7">→ الفصل السابق</button>
+								<button class="gc-page-btn primary" type="button" data-goto-gch="9">الفصل التالي ←</button>
+							</div>
+						</footer>
+					</article>
+					<!-- ═══ CHAPTER 9 ═══ -->
+					<article class="guide-chapter" data-gch="9" hidden>
+						<header class="gc-header">
+							<div class="gc-header-top">
+								<div class="gc-badges"><span class="gc-badge">الفصل 09</span><span class="gc-badge">العوامل المنطقية</span></div>
+								<button class="gc-jump-qa" type="button" data-jump-chapter="9">حل أسئلة الفصل ←</button>
+							</div>
+							<h3>الفصل 9: العوامل المنطقية</h3>
+							<div class="gc-goal"><strong>🎯 هنتعلم إيه؟</strong><span>نربط شرطين مع بعض في شرط واحد.</span></div>
+						</header>
+						<div class="gc-body">
+							<section class="gc-topic">
+								<div class="gc-topic-head"><span class="gc-topic-num">1</span><h4>و (<code class="gc-ic">&amp;&amp;</code>)</h4></div>
+								<p><code class="gc-ic">&amp;&amp;</code> معناها "و": الشرطين لازم الاتنين يتحققوا.</p>
+								<div class="gc-code-card">
+									<div class="gc-code-bar"><span class="gc-code-lang"><i></i>JS · شرطان معًا (&amp;&amp;)</span><div class="gc-code-actions"><button class="gc-btn-copy" type="button">نسخ</button><button class="gc-btn-try" type="button">جرّب في المحرر ▶</button></div></div>
+<pre dir="ltr"><code><span class="tk-kw">let</span> numberOfPeople = <span class="tk-num">2</span>;
+<span class="tk-kw">let</span> fee = <span class="tk-num">3500</span>;
+<span class="tk-kw">if</span> (numberOfPeople &gt;= <span class="tk-num">2</span> &amp;&amp; fee &gt;= <span class="tk-num">3000</span>) {
+  <span class="tk-fn">console.log</span>(<span class="tk-str">"Free mug"</span>);
+}</code></pre>
+									<div class="gc-output"><span class="gc-out-label">› النتيجة:</span><span class="gc-out-val">Free mug</span></div>
+								</div>
+								<p>لأن عدد الأشخاص 2 أو أكتر و الرسوم 3000 أو أكتر، الاتنين صح. لو واحد بس غلط (مثلًا <code class="gc-ic">fee = 2000</code>) مفيش حاجة هتتطبع.</p>
+								<p>اسم العلامة <code class="gc-ic">&amp;</code> بالإنجليزي: <code class="gc-ic">ampersand</code>.</p>
+							</section>
+
+							<section class="gc-topic">
+								<div class="gc-topic-head"><span class="gc-topic-num">2</span><h4>أو (<code class="gc-ic">||</code>)</h4></div>
+								<p><code class="gc-ic">||</code> معناها "أو": يكفي شرط واحد يتحقق.</p>
+								<div class="gc-code-card">
+									<div class="gc-code-bar"><span class="gc-code-lang"><i></i>JS · أحد الشرطين (||)</span><div class="gc-code-actions"><button class="gc-btn-copy" type="button">نسخ</button><button class="gc-btn-try" type="button">جرّب في المحرر ▶</button></div></div>
+<pre dir="ltr"><code><span class="tk-kw">let</span> age = <span class="tk-num">15</span>;
+<span class="tk-kw">if</span> (age &lt;= <span class="tk-num">12</span> || age &gt;= <span class="tk-num">65</span>) {
+  <span class="tk-fn">console.log</span>(<span class="tk-str">"30% off"</span>);
+}</code></pre>
+									<div class="gc-output"><span class="gc-out-label">› النتيجة:</span><span class="gc-out-empty">مفيش حاجة بتتطبع، لأن 15 مش أصغر من أو تساوي 12 ولا أكبر من أو تساوي 65.</span></div>
+								</div>
+								<p>لو كان <code class="gc-ic">age = 10</code> أو <code class="gc-ic">age = 70</code> هيتطبع <code class="gc-ic">30% off</code>.</p>
+								<p>اسم العلامة <code class="gc-ic">|</code> بالإنجليزي: <code class="gc-ic">vertical bar</code>، وبنكتبها مرتين <code class="gc-ic">||</code>.</p>
+							</section>
+
+							<section class="gc-topic">
+								<div class="gc-topic-head"><span class="gc-topic-num">3</span><h4>الفرق بينهم</h4></div>
+								<div class="gc-compare-grid">
+									<div class="gc-mini-box"><strong><code class="gc-ic">&amp;&amp;</code> (و)</strong><p>كل الشروط لازم تكون صح. <strong>صارمة</strong>.</p></div>
+									<div class="gc-mini-box"><strong><code class="gc-ic">||</code> (أو)</strong><p>واحد صح يكفي. <strong>متساهلة</strong>.</p></div>
+								</div>
+							</section>
+
+							<div class="gc-mistakes">
+								<h4>⚠️ أخطاء شائعة</h4>
+								<ul>
+									<li>كتابة <code class="gc-ic">&amp;</code> أو <code class="gc-ic">|</code> مرة واحدة بدل <code class="gc-ic">&amp;&amp;</code> و <code class="gc-ic">||</code>.</li>
+									<li>كتابة المتغير مرة واحدة: <code class="gc-ic">age &lt;= 12 || &gt;= 65</code> غلط، لازم نكرر <code class="gc-ic">age</code> في كل شرط: <code class="gc-ic">age &lt;= 12 || age &gt;= 65</code>.</li>
+									<li>الخلط بين "و" و"أو".</li>
+								</ul>
+							</div>
+
+							<div class="gc-practice">
+								<div class="gc-practice-head"><h4>✏️ تدريب</h4></div>
+								<p class="gc-practice-prompt">لو <code class="gc-ic">age</code> أصغر من أو تساوي <code class="gc-ic">18</code>، و <code class="gc-ic">numberOfPeople</code> أكبر من أو تساوي <code class="gc-ic">5</code>، اطبع <code class="gc-ic">Student group discount</code>.</p>
+								<div class="gc-practice-actions"><button class="gc-reveal-btn" type="button">اكشف الحل 👀</button></div>
+								<div class="gc-practice-sol" hidden>
+									<div class="gc-code-card">
+										<div class="gc-code-bar"><span class="gc-code-lang"><i></i>الحل</span><div class="gc-code-actions"><button class="gc-btn-copy" type="button">نسخ</button><button class="gc-btn-try" type="button">جرّب في المحرر ▶</button></div></div>
+<pre dir="ltr"><code><span class="tk-kw">let</span> age = <span class="tk-num">15</span>;
+<span class="tk-kw">let</span> numberOfPeople = <span class="tk-num">7</span>;
+<span class="tk-kw">if</span> (age &lt;= <span class="tk-num">18</span> &amp;&amp; numberOfPeople &gt;= <span class="tk-num">5</span>) {
+  <span class="tk-fn">console.log</span>(<span class="tk-str">"Student group discount"</span>);
+}</code></pre>
+									</div>
+								</div>
+							</div>
+						</div>
+						<footer class="gc-footer">
+							<button class="gc-done-btn" type="button" data-done-btn="9">☐ خلصت فهم الفصل</button>
+							<div class="gc-pager">
+								<button class="gc-page-btn" type="button" data-goto-gch="8">→ الفصل السابق</button>
+								<button class="gc-page-btn primary" type="button" data-goto-gch="10">الفصل التالي ←</button>
+							</div>
+						</footer>
+					</article>
+
+					<!-- ═══ CHAPTER 10 ═══ -->
+					<article class="guide-chapter" data-gch="10" hidden>
+						<header class="gc-header">
+							<div class="gc-header-top">
+								<div class="gc-badges"><span class="gc-badge">الفصل 10</span><span class="gc-badge">الحلقات التكرارية</span></div>
+								<button class="gc-jump-qa" type="button" data-jump-chapter="10">حل أسئلة الفصل ←</button>
+							</div>
+							<h3>الفصل 10: العملية التكرارية (<code dir="ltr" style="color:#c4b5fd">for</code>)</h3>
+							<div class="gc-goal"><strong>🎯 هنتعلم إيه؟</strong><span>إزاي نخلي الكمبيوتر يكرر أمر عدد مرات من غير ما نكتبه كل مرة.</span></div>
+						</header>
+						<div class="gc-body">
+							<section class="gc-topic">
+								<div class="gc-topic-head"><span class="gc-topic-num">1</span><h4>ليه محتاجين التكرار؟</h4></div>
+								<p>لو عاوز تطبع كلمة 100 مرة، مش هتكتب <code class="gc-ic">console.log</code> مية سطر! بنستخدم حلقة <code class="gc-ic">for</code>.</p>
+							</section>
+
+							<section class="gc-topic">
+								<div class="gc-topic-head"><span class="gc-topic-num">2</span><h4>الشكل العام</h4></div>
+								<div class="gc-code-card">
+									<div class="gc-code-bar"><span class="gc-code-lang"><i></i>JS · حلقة 10 مرات</span><div class="gc-code-actions"><button class="gc-btn-copy" type="button">نسخ</button><button class="gc-btn-try" type="button">جرّب في المحرر ▶</button></div></div>
+<pre dir="ltr"><code><span class="tk-kw">for</span> (<span class="tk-kw">let</span> i = <span class="tk-num">0</span>; i &lt; <span class="tk-num">10</span>; i++) {
+  <span class="tk-fn">console.log</span>(<span class="tk-str">"campus"</span>);
+}</code></pre>
+									<div class="gc-output"><span class="gc-out-label">› النتيجة:</span><span class="gc-out-empty">كلمة <code class="gc-ic">campus</code> بتتطبع 10 مرات.</span></div>
+								</div>
+								<p>جوه القوسين 3 حاجات، بنفصل بينهم بـ <code class="gc-ic">;</code></p>
+								<div class="gc-anatomy">
+									<div class="gc-anatomy-part"><code>let i = 0</code><span>البداية: عدّاد اسمه <code class="gc-ic">i</code> بيبدأ من <code class="gc-ic">0</code>.</span></div>
+									<div class="gc-anatomy-part"><code>i &lt; 10</code><span>الشرط: كمّل طول ما <code class="gc-ic">i</code> أصغر من <code class="gc-ic">10</code>.</span></div>
+									<div class="gc-anatomy-part"><code>i++</code><span>الزيادة: بعد كل لفة زوّد <code class="gc-ic">i</code> بواحد.</span></div>
+								</div>
+								<p>وبين <code class="gc-ic">{ }</code> بنكتب الكود اللي هيتكرر.</p>
+							</section>
+
+							<section class="gc-topic">
+								<div class="gc-topic-head"><span class="gc-topic-num">3</span><h4>إزاي بتشتغل خطوة بخطوة؟ (مثال بـ 3 مرات)</h4></div>
+								<div class="gc-code-card">
+									<div class="gc-code-bar"><span class="gc-code-lang"><i></i>JS · مثال 3 لفات</span><div class="gc-code-actions"><button class="gc-btn-copy" type="button">نسخ</button><button class="gc-btn-try" type="button">جرّب في المحرر ▶</button></div></div>
+<pre dir="ltr"><code><span class="tk-kw">for</span> (<span class="tk-kw">let</span> i = <span class="tk-num">0</span>; i &lt; <span class="tk-num">3</span>; i++) {
+  <span class="tk-fn">console.log</span>(<span class="tk-str">"Red lorry, yellow lorry"</span>);
+}</code></pre>
+								</div>
+								<div class="gc-table-wrap">
+									<table class="gc-table">
+										<thead><tr><th>اللفة</th><th>قيمة <code class="gc-ic">i</code></th><th><code class="gc-ic">i &lt; 3</code> ؟</th><th>بيطبع؟</th></tr></thead>
+										<tbody>
+											<tr><td>1</td><td>0</td><td><span class="gc-pill-ok">صح</span></td><td>أيوه</td></tr>
+											<tr><td>2</td><td>1</td><td><span class="gc-pill-ok">صح</span></td><td>أيوه</td></tr>
+											<tr><td>3</td><td>2</td><td><span class="gc-pill-ok">صح</span></td><td>أيوه</td></tr>
+											<tr><td>4</td><td>3</td><td><span class="gc-pill-no">غلط</span></td><td>بيقف</td></tr>
+										</tbody>
+									</table>
+								</div>
+								<p>عدد المرات = <strong>3</strong>.</p>
+							</section>
+
+							<section class="gc-topic">
+								<div class="gc-topic-head"><span class="gc-topic-num">4</span><h4><code class="gc-ic">i++</code> يعني إيه؟</h4></div>
+								<p><code class="gc-ic">i++</code> هي اختصار لـ <code class="gc-ic">i = i + 1</code> (زوّد واحد). الاتنين بيعملوا نفس الشغل:</p>
+								<div class="gc-code-card">
+									<div class="gc-code-bar"><span class="gc-code-lang"><i></i>JS · عدّاد count</span><div class="gc-code-actions"><button class="gc-btn-copy" type="button">نسخ</button><button class="gc-btn-try" type="button">جرّب في المحرر ▶</button></div></div>
+<pre dir="ltr"><code><span class="tk-kw">for</span> (<span class="tk-kw">let</span> count = <span class="tk-num">0</span>; count &lt; <span class="tk-num">10</span>; count = count + <span class="tk-num">1</span>) {
+  <span class="tk-fn">console.log</span>(<span class="tk-str">"deer"</span>);
+}</code></pre>
+								</div>
+								<p>دا بيطبع <code class="gc-ic">deer</code> 10 مرات زي بالظبط اللي بيستخدم <code class="gc-ic">count++</code>. اسم العدّاد ممكن يكون أي اسم (<code class="gc-ic">i</code> أو <code class="gc-ic">count</code>)، بس اكتب الاسم اللي السؤال طلبه.</p>
+							</section>
+
+							<section class="gc-topic">
+								<div class="gc-topic-head"><span class="gc-topic-num">5</span><h4>لو البداية مش 0</h4></div>
+								<div class="gc-code-card">
+									<div class="gc-code-bar"><span class="gc-code-lang"><i></i>JS · البداية من 1</span><div class="gc-code-actions"><button class="gc-btn-copy" type="button">نسخ</button><button class="gc-btn-try" type="button">جرّب في المحرر ▶</button></div></div>
+<pre dir="ltr"><code><span class="tk-kw">for</span> (<span class="tk-kw">let</span> i = <span class="tk-num">1</span>; i &lt; <span class="tk-num">3</span>; i++) {
+  <span class="tk-fn">console.log</span>(<span class="tk-str">"Red lorry, yellow lorry"</span>);
+}</code></pre>
+								</div>
+								<p>هنا <code class="gc-ic">i</code> بتبدأ من 1 (يعني 1 و 2) فالنتيجة مرتين بس.</p>
+								<div class="guide-bento-note">📐 القاعدة: عدد المرات = (الرقم اللي بعد <code class="gc-ic">&lt;</code>) − (قيمة البداية).</div>
+							</section>
+
+							<section class="gc-topic">
+								<div class="gc-topic-head"><span class="gc-topic-num">6</span><h4>100 مرة</h4></div>
+								<div class="gc-code-card">
+									<div class="gc-code-bar"><span class="gc-code-lang"><i></i>JS · تكرار 100 مرة</span><div class="gc-code-actions"><button class="gc-btn-copy" type="button">نسخ</button><button class="gc-btn-try" type="button">جرّب في المحرر ▶</button></div></div>
+<pre dir="ltr"><code><span class="tk-kw">for</span> (<span class="tk-kw">let</span> i = <span class="tk-num">0</span>; i &lt; <span class="tk-num">100</span>; i++) {
+  <span class="tk-fn">console.log</span>(<span class="tk-str">"Red lorry, yellow lorry"</span>);
+}</code></pre>
+								</div>
+							</section>
+
+							<section class="gc-topic">
+								<div class="gc-topic-head"><span class="gc-topic-num">7</span><h4>كتابة الكود على أكتر من سطر</h4></div>
+								<p>ممكن نكتب <code class="gc-ic">{</code> و <code class="gc-ic">}</code> في أسطر منفصلة عشان الكود يبقى منظم، والنتيجة نفسها:</p>
+								<div class="gc-code-card">
+									<div class="gc-code-bar"><span class="gc-code-lang"><i></i>JS · تنسيق الأسطر</span><div class="gc-code-actions"><button class="gc-btn-copy" type="button">نسخ</button><button class="gc-btn-try" type="button" data-run-code='let numberOfPeople = 2;\nlet fee = 3500;\nif (numberOfPeople >= 2 && fee >= 3000) {\n  console.log("Free mug");\n}'>جرّب في المحرر ▶</button></div></div>
+<pre dir="ltr"><code><span class="tk-kw">if</span> (numberOfPeople &gt;= <span class="tk-num">2</span> &amp;&amp; fee &gt;= <span class="tk-num">3000</span>) {
+  <span class="tk-fn">console.log</span>(<span class="tk-str">"Free mug"</span>);
+}</code></pre>
+								</div>
+								<p>ولما السؤال بيقول "البرنامج كله في 3 أسطر" يبقى: سطر <code class="gc-ic">for</code>، سطر الأمر، سطر <code class="gc-ic">}</code>.</p>
+							</section>
+
+							<div class="gc-mistakes">
+								<h4>⚠️ أخطاء شائعة</h4>
+								<ul>
+									<li>استخدام <code class="gc-ic">,</code> بدل <code class="gc-ic">;</code> جوه قوسين الـ <code class="gc-ic">for</code>.</li>
+									<li>كتابة <code class="gc-ic">&lt;=</code> بدل <code class="gc-ic">&lt;</code> فبتزيد لفة زيادة (<code class="gc-ic">i &lt;= 10</code> من <code class="gc-ic">0</code> هتطبع 11 مرة).</li>
+									<li>نسيان <code class="gc-ic">{ }</code>.</li>
+								</ul>
+							</div>
+
+							<div class="gc-practice">
+								<div class="gc-practice-head"><h4>✏️ تدريب</h4></div>
+								<p class="gc-practice-prompt">اطبع <code class="gc-ic">Good morning</code> عشر مرات (3 أسطر، والمتغير اسمه <code class="gc-ic">i</code>).</p>
+								<div class="gc-practice-actions"><button class="gc-reveal-btn" type="button">اكشف الحل 👀</button></div>
+								<div class="gc-practice-sol" hidden>
+									<div class="gc-code-card">
+										<div class="gc-code-bar"><span class="gc-code-lang"><i></i>الحل (3 أسطر)</span><div class="gc-code-actions"><button class="gc-btn-copy" type="button">نسخ</button><button class="gc-btn-try" type="button">جرّب في المحرر ▶</button></div></div>
+<pre dir="ltr"><code><span class="tk-kw">for</span> (<span class="tk-kw">let</span> i = <span class="tk-num">0</span>; i &lt; <span class="tk-num">10</span>; i++) {
+  <span class="tk-fn">console.log</span>(<span class="tk-str">"Good morning"</span>);
+}</code></pre>
+									</div>
+								</div>
+							</div>
+						</div>
+						<footer class="gc-footer">
+							<button class="gc-done-btn" type="button" data-done-btn="10">☐ خلصت فهم الفصل</button>
+							<div class="gc-pager">
+								<button class="gc-page-btn" type="button" data-goto-gch="9">→ الفصل السابق</button>
+								<button class="gc-page-btn primary" type="button" data-goto-gch="11">الفصل التالي ←</button>
+							</div>
+						</footer>
+					</article>
+
+					<!-- ═══ CHAPTER 11 (REVIEW) ═══ -->
+					<article class="guide-chapter" data-gch="11" hidden>
+						<header class="gc-header">
+							<div class="gc-header-top">
+								<div class="gc-badges"><span class="gc-badge">الفصل 11</span><span class="gc-badge review">مراجعة الفهم (9 و 10)</span></div>
+								<button class="gc-jump-qa" type="button" data-jump-chapter="11">حل أسئلة الفصل ←</button>
+							</div>
+							<h3>الفصل 11: مراجعة الفهم (9 و 10)</h3>
+							<div class="gc-goal"><strong>🎯 هنتعلم إيه؟</strong><span>تجميع للعوامل المنطقية مع حلقة <code dir="ltr">for</code>.</span></div>
+						</header>
+						<div class="gc-body">
+							<div class="gc-checklist">
+								<h4>✅ نقط المراجعة</h4>
+								<ul>
+									<li><span>✅</span><span><code class="gc-ic">&amp;&amp;</code> ← و (الاتنين صح).</span></li>
+									<li><span>✅</span><span><code class="gc-ic">||</code> ← أو (واحد صح يكفي).</span></li>
+									<li><span>✅</span><span><code class="gc-ic">for (let i = 0; i &lt; عدد المرات; i++) { الأمر }</code></span></li>
+								</ul>
+							</div>
+
+							<section class="gc-topic">
+								<div class="gc-topic-head"><span class="gc-topic-num">★</span><h4>أمثلة المراجعة</h4></div>
+								<div class="gc-code-card">
+									<div class="gc-code-bar"><span class="gc-code-lang"><i></i>JS · الخصم بالعمر</span><div class="gc-code-actions"><button class="gc-btn-copy" type="button">نسخ</button><button class="gc-btn-try" type="button">جرّب في المحرر ▶</button></div></div>
+<pre dir="ltr"><code><span class="tk-kw">let</span> age = <span class="tk-num">15</span>;
+<span class="tk-kw">if</span> (age &lt;= <span class="tk-num">15</span> || age &gt;= <span class="tk-num">70</span>) {
+  <span class="tk-fn">console.log</span>(<span class="tk-str">"Discounts available"</span>);
+}</code></pre>
+									<div class="gc-output"><span class="gc-out-label">› النتيجة:</span><span class="gc-out-val">Discounts available</span><span class="gc-out-empty">لأن 15 أصغر من أو تساوي 15</span></div>
+								</div>
+
+								<div class="gc-code-card">
+									<div class="gc-code-bar"><span class="gc-code-lang"><i></i>JS · تكرار 5 مرات</span><div class="gc-code-actions"><button class="gc-btn-copy" type="button">نسخ</button><button class="gc-btn-try" type="button">جرّب في المحرر ▶</button></div></div>
+<pre dir="ltr"><code><span class="tk-kw">for</span> (<span class="tk-kw">let</span> i = <span class="tk-num">0</span>; i &lt; <span class="tk-num">5</span>; i++) {
+  <span class="tk-fn">console.log</span>(<span class="tk-str">"Go for it"</span>);
+}</code></pre>
+									<div class="gc-output"><span class="gc-out-label">› النتيجة:</span><span class="gc-out-empty"><code class="gc-ic">Go for it</code> خمس مرات.</span></div>
+								</div>
+							</section>
+						</div>
+						<footer class="gc-footer">
+							<button class="gc-done-btn" type="button" data-done-btn="11">☐ خلصت فهم الفصل</button>
+							<div class="gc-pager">
+								<button class="gc-page-btn" type="button" data-goto-gch="10">→ الفصل السابق</button>
+								<button class="gc-page-btn primary" type="button" data-goto-gch="12">الفصل التالي ←</button>
+							</div>
+						</footer>
+					</article>
+
+					<!-- ═══ CHAPTER 12 ═══ -->
+					<article class="guide-chapter" data-gch="12" hidden>
+						<header class="gc-header">
+							<div class="gc-header-top">
+								<div class="gc-badges"><span class="gc-badge">الفصل 12</span><span class="gc-badge">الدوال (Functions)</span></div>
+								<button class="gc-jump-qa" type="button" data-jump-chapter="12">حل أسئلة الفصل ←</button>
+							</div>
+							<h3>الفصل 12: الدالة (1)</h3>
+							<div class="gc-goal"><strong>🎯 هنتعلم إيه؟</strong><span>يعني إيه دالة، الدوال الجاهزة، وإزاي نعمل دالة بنفسنا.</span></div>
+						</header>
+						<div class="gc-body">
+							<section class="gc-topic">
+								<div class="gc-topic-head"><span class="gc-topic-num">1</span><h4>يعني إيه دالة (Function)؟</h4></div>
+								<p>الدالة زي <strong>ماكينة</strong>: بتدخّلها حاجة، بتشتغل عليها، وبتطلّعلك نتيجة. زي عصارة: تدخّل برتقال وتطلّع عصير.</p>
+							</section>
+
+							<section class="gc-topic">
+								<div class="gc-topic-head"><span class="gc-topic-num">2</span><h4>دوال جاهزة في JavaScript</h4></div>
+								<p>الدوال دي موجودة جاهزة، بتبدأ بكلمة <code class="gc-ic">Math</code> (حرف <code class="gc-ic">M</code> كبير):</p>
+								<div class="gc-code-card">
+									<div class="gc-code-bar"><span class="gc-code-lang"><i></i>JS · دوال Math</span><div class="gc-code-actions"><button class="gc-btn-copy" type="button">نسخ</button><button class="gc-btn-try" type="button">جرّب في المحرر ▶</button></div></div>
+<pre dir="ltr"><code><span class="tk-fn">console.log</span>(<span class="tk-fn">Math.round</span>(<span class="tk-num">9.8</span>));       <span class="tk-com">// 10</span>
+<span class="tk-fn">console.log</span>(<span class="tk-fn">Math.round</span>(<span class="tk-num">10.3</span>));      <span class="tk-com">// 10</span>
+<span class="tk-fn">console.log</span>(<span class="tk-fn">Math.max</span>(<span class="tk-num">5</span>, <span class="tk-num">10</span>, <span class="tk-num">50</span>));   <span class="tk-com">// 50</span>
+<span class="tk-fn">console.log</span>(<span class="tk-fn">Math.min</span>(<span class="tk-num">5</span>, <span class="tk-num">10</span>, <span class="tk-num">50</span>));   <span class="tk-com">// 5</span></code></pre>
+									<div class="gc-output"><span class="gc-out-label">› النتيجة:</span><span class="gc-out-val">10
+10
+50
+5</span></div>
+								</div>
+								<ul class="gc-list">
+									<li><code class="gc-ic">Math.round(رقم)</code> ← بتقرّب الرقم لأقرب عدد صحيح.</li>
+									<li><code class="gc-ic">Math.max(...)</code> ← بتطلّع أكبر رقم.</li>
+									<li><code class="gc-ic">Math.min(...)</code> ← بتطلّع أصغر رقم.</li>
+								</ul>
+								<p>القيمة اللي بنحطها بين القوسين اسمها <strong>وسيط (argument)</strong>.</p>
+							</section>
+
+							<section class="gc-topic">
+								<div class="gc-topic-head"><span class="gc-topic-num">3</span><h4>نعمل دالة بنفسنا</h4></div>
+								<div class="gc-code-card">
+									<div class="gc-code-bar"><span class="gc-code-lang"><i></i>JS · دالة split3</span><div class="gc-code-actions"><button class="gc-btn-copy" type="button">نسخ</button><button class="gc-btn-try" type="button">جرّب في المحرر ▶</button></div></div>
+<pre dir="ltr"><code><span class="tk-kw">function</span> <span class="tk-fn">split3</span>(total) {
+  <span class="tk-kw">let</span> result = total / <span class="tk-num">3</span>;
+  <span class="tk-kw">return</span> result;
+}
+<span class="tk-fn">console.log</span>(<span class="tk-fn">split3</span>(<span class="tk-num">2800</span>));</code></pre>
+									<div class="gc-output"><span class="gc-out-label">› النتيجة:</span><span class="gc-out-val">933.3333333333334</span></div>
+								</div>
+								<p>شرح كل جزء:</p>
+								<div class="gc-anatomy">
+									<div class="gc-anatomy-part"><code>function</code><span>كلمة معناها "أنا بعرّف دالة".</span></div>
+									<div class="gc-anatomy-part"><code>split3</code><span>اسم الدالة (إحنا اللي بنختاره).</span></div>
+									<div class="gc-anatomy-part"><code>(total)</code><span>الوسيط: القيمة اللي الدالة هتستقبلها.</span></div>
+									<div class="gc-anatomy-part"><code>{ }</code><span>جسم الدالة: الشغل اللي بتعمله.</span></div>
+									<div class="gc-anatomy-part"><code>let result = total / 3;</code><span>بنحسب ونخزّن في متغير.</span></div>
+									<div class="gc-anatomy-part"><code>return result;</code><span>بترجّع النتيجة لمن استدعاها.</span></div>
+									<div class="gc-anatomy-part"><code>split3(2800)</code><span>استدعاء الدالة: بنشغّلها ونديها <code class="gc-ic">2800</code>.</span></div>
+								</div>
+								<p>الدالة لما بنكتبها مبتشتغلش لوحدها. لازم نستدعيها بالاسم وبعده قوسين.</p>
+							</section>
+
+							<section class="gc-topic">
+								<div class="gc-topic-head"><span class="gc-topic-num">4</span><h4>أمثلة من المنهج</h4></div>
+								<p>دالة بتقسم على 5:</p>
+								<div class="gc-code-card">
+									<div class="gc-code-bar"><span class="gc-code-lang"><i></i>JS · split5</span><div class="gc-code-actions"><button class="gc-btn-copy" type="button">نسخ</button><button class="gc-btn-try" type="button">جرّب في المحرر ▶</button></div></div>
+<pre dir="ltr"><code><span class="tk-kw">function</span> <span class="tk-fn">split5</span>(total) {
+  <span class="tk-kw">let</span> result = total / <span class="tk-num">5</span>;
+  <span class="tk-kw">return</span> result;
+}
+<span class="tk-fn">console.log</span>(<span class="tk-fn">split5</span>(<span class="tk-num">12500</span>));   <span class="tk-com">// 2500</span></code></pre>
+									<div class="gc-output"><span class="gc-out-label">› النتيجة:</span><span class="gc-out-val">2500</span></div>
+								</div>
+								<p>دالة بتضرب في 5:</p>
+								<div class="gc-code-card">
+									<div class="gc-code-bar"><span class="gc-code-lang"><i></i>JS · calc5</span><div class="gc-code-actions"><button class="gc-btn-copy" type="button">نسخ</button><button class="gc-btn-try" type="button">جرّب في المحرر ▶</button></div></div>
+<pre dir="ltr"><code><span class="tk-kw">function</span> <span class="tk-fn">calc5</span>(num) {
+  <span class="tk-kw">let</span> result = num * <span class="tk-num">5</span>;
+  <span class="tk-kw">return</span> result;
+}
+<span class="tk-fn">console.log</span>(<span class="tk-fn">calc5</span>(<span class="tk-num">10</span>));   <span class="tk-com">// 50</span></code></pre>
+									<div class="gc-output"><span class="gc-out-label">› النتيجة:</span><span class="gc-out-val">50</span></div>
+								</div>
+							</section>
+
+							<div class="gc-mistakes">
+								<h4>⚠️ أخطاء شائعة</h4>
+								<ul>
+									<li>كتابة <code class="gc-ic">Math</code> بحرف صغير <code class="gc-ic">math</code>.</li>
+									<li>نسيان <code class="gc-ic">return</code> فالدالة مترجعش حاجة.</li>
+									<li>كتابة اسم الدالة في الاستدعاء بشكل مختلف عن اللي عرّفناه.</li>
+								</ul>
+							</div>
+
+							<div class="gc-practice">
+								<div class="gc-practice-head"><h4>✏️ تدريب</h4></div>
+								<p class="gc-practice-prompt">اعمل دالة اسمها <code class="gc-ic">calc5</code> وسيطها <code class="gc-ic">num</code> بتضرب في <code class="gc-ic">5</code>، واستدعيها بـ <code class="gc-ic">10</code>.</p>
+								<div class="gc-practice-actions"><button class="gc-reveal-btn" type="button">اكشف الحل 👀</button></div>
+								<div class="gc-practice-sol" hidden>
+									<div class="gc-code-card">
+										<div class="gc-code-bar"><span class="gc-code-lang"><i></i>الحل</span><div class="gc-code-actions"><button class="gc-btn-copy" type="button">نسخ</button><button class="gc-btn-try" type="button">جرّب في المحرر ▶</button></div></div>
+<pre dir="ltr"><code><span class="tk-kw">function</span> <span class="tk-fn">calc5</span>(num) {
+  <span class="tk-kw">let</span> result = num * <span class="tk-num">5</span>;
+  <span class="tk-kw">return</span> result;
+}
+<span class="tk-fn">console.log</span>(<span class="tk-fn">calc5</span>(<span class="tk-num">10</span>));</code></pre>
+									</div>
+								</div>
+							</div>
+						</div>
+						<footer class="gc-footer">
+							<button class="gc-done-btn" type="button" data-done-btn="12">☐ خلصت فهم الفصل</button>
+							<div class="gc-pager">
+								<button class="gc-page-btn" type="button" data-goto-gch="11">→ الفصل السابق</button>
+								<button class="gc-page-btn primary" type="button" data-goto-gch="13">الفصل التالي ←</button>
+							</div>
+						</footer>
+					</article>
+
+					<!-- ═══ CHAPTER 13 ═══ -->
+					<article class="guide-chapter" data-gch="13" hidden>
+						<header class="gc-header">
+							<div class="gc-header-top">
+								<div class="gc-badges"><span class="gc-badge">الفصل 13</span><span class="gc-badge">الدالة (2)</span></div>
+								<button class="gc-jump-qa" type="button" data-jump-chapter="13">حل أسئلة الفصل ←</button>
+							</div>
+							<h3>الفصل 13: الدالة (2)</h3>
+							<div class="gc-goal"><strong>🎯 هنتعلم إيه؟</strong><span>دالة بوسيطين، وقطع الكسر، والأرقام العشوائية.</span></div>
+						</header>
+						<div class="gc-body">
+							<section class="gc-topic">
+								<div class="gc-topic-head"><span class="gc-topic-num">1</span><h4>دالة بوسيطين</h4></div>
+								<div class="gc-code-card">
+									<div class="gc-code-bar"><span class="gc-code-lang"><i></i>JS · وسيطين</span><div class="gc-code-actions"><button class="gc-btn-copy" type="button">نسخ</button><button class="gc-btn-try" type="button">جرّب في المحرر ▶</button></div></div>
+<pre dir="ltr"><code><span class="tk-kw">function</span> <span class="tk-fn">sum</span>(num1, num2) {
+  <span class="tk-kw">let</span> result = num1 + num2;
+  <span class="tk-kw">return</span> result;
+}
+<span class="tk-fn">console.log</span>(<span class="tk-fn">sum</span>(<span class="tk-num">10</span>, <span class="tk-num">20</span>));   <span class="tk-com">// 30</span></code></pre>
+									<div class="gc-output"><span class="gc-out-label">› النتيجة:</span><span class="gc-out-val">30</span></div>
+								</div>
+								<p>الوسيطين بنفصل بينهم بـ <code class="gc-ic">,</code>، وبنبعتهم بنفس الترتيب.</p>
+							</section>
+
+							<section class="gc-topic">
+								<div class="gc-topic-head"><span class="gc-topic-num">2</span><h4><code class="gc-ic">Math.round</code> و <code class="gc-ic">Math.floor</code></h4></div>
+								<div class="gc-compare-grid">
+									<div class="gc-mini-box"><strong><code class="gc-ic">Math.round</code></strong><p>بتقرّب لأقرب عدد صحيح (من نص <code class="gc-ic">.5</code> فوق بتطلع لفوق).</p></div>
+									<div class="gc-mini-box"><strong><code class="gc-ic">Math.floor</code></strong><p>بتقطع الكسر (بتنزل دايمًا للعدد الصحيح الأصغر).</p></div>
+								</div>
+								<div class="gc-code-card">
+									<div class="gc-code-bar"><span class="gc-code-lang"><i></i>JS · round مقابل floor</span><div class="gc-code-actions"><button class="gc-btn-copy" type="button">نسخ</button><button class="gc-btn-try" type="button">جرّب في المحرر ▶</button></div></div>
+<pre dir="ltr"><code><span class="tk-fn">console.log</span>(<span class="tk-fn">Math.round</span>(<span class="tk-num">10.5</span>));   <span class="tk-com">// 11</span>
+<span class="tk-fn">console.log</span>(<span class="tk-fn">Math.floor</span>(<span class="tk-num">10.5</span>));   <span class="tk-com">// 10</span>
+<span class="tk-fn">console.log</span>(<span class="tk-fn">Math.floor</span>(<span class="tk-num">7.8</span>));    <span class="tk-com">// 7</span>
+<span class="tk-fn">console.log</span>(<span class="tk-fn">Math.round</span>(<span class="tk-num">10.4</span>));   <span class="tk-com">// 10</span></code></pre>
+									<div class="gc-output"><span class="gc-out-label">› النتيجة:</span><span class="gc-out-val">11
+10
+7
+10</span></div>
+								</div>
+								<p>اتذكر: <code class="gc-ic">round</code> من نص (<code class="gc-ic">.5</code>) فوق بتطلع لفوق، و <code class="gc-ic">floor</code> دايمًا بتنزل.</p>
+							</section>
+
+							<section class="gc-topic">
+								<div class="gc-topic-head"><span class="gc-topic-num">3</span><h4>الأرقام العشوائية</h4></div>
+								<div class="gc-code-card">
+									<div class="gc-code-bar"><span class="gc-code-lang"><i></i>JS · رقم عشوائي بين 0 و 1</span><div class="gc-code-actions"><button class="gc-btn-copy" type="button">نسخ</button><button class="gc-btn-try" type="button">جرّب في المحرر ▶</button></div></div>
+<pre dir="ltr"><code><span class="tk-fn">console.log</span>(<span class="tk-fn">Math.random</span>());</code></pre>
+								</div>
+								<p><code class="gc-ic">Math.random()</code> بتطلّع رقم عشوائي بين <code class="gc-ic">0</code> و <code class="gc-ic">1</code> (زي <code class="gc-ic">0.4732...</code>)، وكل مرة بتتغير.</p>
+								<p>نكبّر الرقم بالضرب:</p>
+								<div class="gc-code-card">
+									<div class="gc-code-bar"><span class="gc-code-lang"><i></i>JS · توسيع المدى</span><div class="gc-code-actions"><button class="gc-btn-copy" type="button">نسخ</button><button class="gc-btn-try" type="button">جرّب في المحرر ▶</button></div></div>
+<pre dir="ltr"><code><span class="tk-fn">console.log</span>(<span class="tk-fn">Math.random</span>() * <span class="tk-num">10</span>);   <span class="tk-com">// رقم بين 0 و 10 بكسور</span></code></pre>
+								</div>
+								<p>ونقطع الكسر عشان ياخد أرقام صحيحة من 0 لـ 9:</p>
+								<div class="gc-code-card">
+									<div class="gc-code-bar"><span class="gc-code-lang"><i></i>JS · رقم صحيح من 0 لـ 9</span><div class="gc-code-actions"><button class="gc-btn-copy" type="button">نسخ</button><button class="gc-btn-try" type="button">جرّب في المحرر ▶</button></div></div>
+<pre dir="ltr"><code><span class="tk-fn">console.log</span>(<span class="tk-fn">Math.floor</span>(<span class="tk-fn">Math.random</span>() * <span class="tk-num">10</span>));</code></pre>
+								</div>
+								<p>ونعمل "حظ" (زي عملة معدنية):</p>
+								<div class="gc-code-card">
+									<div class="gc-code-bar"><span class="gc-code-lang"><i></i>JS · شرط عشوائي</span><div class="gc-code-actions"><button class="gc-btn-copy" type="button">نسخ</button><button class="gc-btn-try" type="button" data-run-code='if (Math.random() >= 0.5) {\n  console.log("Heads (true)");\n} else {\n  console.log("Tails (false)");\n}'>جرّب في المحرر ▶</button></div></div>
+<pre dir="ltr"><code><span class="tk-fn">Math.random</span>() &gt;= <span class="tk-num">0.5</span></code></pre>
+								</div>
+								<p>النتيجة <code class="gc-ic">true</code> أو <code class="gc-ic">false</code> بشكل عشوائي، وبنحطها جوه <code class="gc-ic">if</code> عشان نتحكم في اللي يتطبع.</p>
+							</section>
+
+							<div class="gc-mistakes">
+								<h4>⚠️ أخطاء شائعة</h4>
+								<ul>
+									<li>نسيان <code class="gc-ic">()</code> بعد <code class="gc-ic">Math.random</code>.</li>
+									<li>الخلط بين <code class="gc-ic">round</code> و <code class="gc-ic">floor</code>.</li>
+								</ul>
+							</div>
+
+							<div class="gc-practice">
+								<div class="gc-practice-head"><h4>✏️ تدريب</h4></div>
+								<p class="gc-practice-prompt">اطبع رقم عشوائي صحيح من <code class="gc-ic">0</code> لـ <code class="gc-ic">9</code>.</p>
+								<div class="gc-practice-actions"><button class="gc-reveal-btn" type="button">اكشف الحل 👀</button></div>
+								<div class="gc-practice-sol" hidden>
+									<div class="gc-code-card">
+										<div class="gc-code-bar"><span class="gc-code-lang"><i></i>الحل</span><div class="gc-code-actions"><button class="gc-btn-copy" type="button">نسخ</button><button class="gc-btn-try" type="button">جرّب في المحرر ▶</button></div></div>
+<pre dir="ltr"><code><span class="tk-fn">console.log</span>(<span class="tk-fn">Math.floor</span>(<span class="tk-fn">Math.random</span>() * <span class="tk-num">10</span>));</code></pre>
+									</div>
+								</div>
+							</div>
+						</div>
+						<footer class="gc-footer">
+							<button class="gc-done-btn" type="button" data-done-btn="13">☐ خلصت فهم الفصل</button>
+							<div class="gc-pager">
+								<button class="gc-page-btn" type="button" data-goto-gch="12">→ الفصل السابق</button>
+								<button class="gc-page-btn primary" type="button" data-goto-gch="14">الفصل التالي ←</button>
+							</div>
+						</footer>
+					</article>
+
+					<!-- ═══ CHAPTER 14 (REVIEW) ═══ -->
+					<article class="guide-chapter" data-gch="14" hidden>
+						<header class="gc-header">
+							<div class="gc-header-top">
+								<div class="gc-badges"><span class="gc-badge">الفصل 14</span><span class="gc-badge review">مراجعة الفهم (12 و 13)</span></div>
+								<button class="gc-jump-qa" type="button" data-jump-chapter="14">حل أسئلة الفصل ←</button>
+							</div>
+							<h3>الفصل 14: مراجعة الفهم (12 و 13)</h3>
+							<div class="gc-goal"><strong>🎯 هنتعلم إيه؟</strong><span>مراجعة الدوال الجاهزة <code dir="ltr">Math</code> والدوال اللي بنعملها بنفسنا.</span></div>
+						</header>
+						<div class="gc-body">
+							<div class="gc-checklist">
+								<h4>✅ نقط المراجعة</h4>
+								<ul>
+									<li><span>✅</span><span><code class="gc-ic">Math.round</code> تقرّب، <code class="gc-ic">Math.floor</code> تقطع الكسر.</span></li>
+									<li><span>✅</span><span><code class="gc-ic">Math.max</code> أكبر قيمة، <code class="gc-ic">Math.min</code> أصغر قيمة.</span></li>
+									<li><span>✅</span><span><code class="gc-ic">Math.random()</code> رقم عشوائي بين 0 و 1.</span></li>
+									<li><span>✅</span><span>الدالة: <code class="gc-ic">function اسم(وسيط) { ... return ...; }</code></span></li>
+								</ul>
+							</div>
+
+							<section class="gc-topic">
+								<div class="gc-topic-head"><span class="gc-topic-num">★</span><h4>أمثلة المراجعة</h4></div>
+								<div class="gc-code-card">
+									<div class="gc-code-bar"><span class="gc-code-lang"><i></i>JS · أمثلة Math</span><div class="gc-code-actions"><button class="gc-btn-copy" type="button">نسخ</button><button class="gc-btn-try" type="button">جرّب في المحرر ▶</button></div></div>
+<pre dir="ltr"><code><span class="tk-fn">console.log</span>(<span class="tk-fn">Math.round</span>(<span class="tk-num">5.7</span>));       <span class="tk-com">// 6</span>
+<span class="tk-fn">console.log</span>(<span class="tk-fn">Math.round</span>(<span class="tk-num">5.5</span>));       <span class="tk-com">// 6</span>
+<span class="tk-fn">console.log</span>(<span class="tk-fn">Math.floor</span>(<span class="tk-num">5.5</span>));       <span class="tk-com">// 5</span>
+<span class="tk-fn">console.log</span>(<span class="tk-fn">Math.max</span>(<span class="tk-num">10</span>, <span class="tk-num">20</span>));      <span class="tk-com">// 20</span>
+<span class="tk-fn">console.log</span>(<span class="tk-fn">Math.min</span>(<span class="tk-num">10</span>, <span class="tk-num">20</span>));      <span class="tk-com">// 10</span></code></pre>
+									<div class="gc-output"><span class="gc-out-label">› النتيجة:</span><span class="gc-out-val">6
+6
+5
+20
+10</span></div>
+								</div>
+
+								<div class="gc-code-card">
+									<div class="gc-code-bar"><span class="gc-code-lang"><i></i>JS · دالة split4</span><div class="gc-code-actions"><button class="gc-btn-copy" type="button">نسخ</button><button class="gc-btn-try" type="button">جرّب في المحرر ▶</button></div></div>
+<pre dir="ltr"><code><span class="tk-kw">function</span> <span class="tk-fn">split4</span>(total) {
+  <span class="tk-kw">let</span> result = total / <span class="tk-num">4</span>;
+  <span class="tk-kw">return</span> result;
+}
+<span class="tk-fn">console.log</span>(<span class="tk-fn">split4</span>(<span class="tk-num">1200</span>));   <span class="tk-com">// 300</span></code></pre>
+									<div class="gc-output"><span class="gc-out-label">› النتيجة:</span><span class="gc-out-val">300</span></div>
+								</div>
+							</section>
+						</div>
+						<footer class="gc-footer">
+							<button class="gc-done-btn" type="button" data-done-btn="14">☐ خلصت فهم الفصل</button>
+							<div class="gc-pager">
+								<button class="gc-page-btn" type="button" data-goto-gch="13">→ الفصل السابق</button>
+								<button class="gc-page-btn primary" type="button" data-goto-gch="15">الفصل التالي ←</button>
+							</div>
+						</footer>
+					</article>
+
+					<!-- ═══ CHAPTER 15 ═══ -->
+					<article class="guide-chapter" data-gch="15" hidden>
+						<header class="gc-header">
+							<div class="gc-header-top">
+								<div class="gc-badges"><span class="gc-badge">الفصل 15</span><span class="gc-badge">أنواع البيانات</span></div>
+								<button class="gc-jump-qa" type="button" data-jump-chapter="15">حل أسئلة الفصل ←</button>
+							</div>
+							<h3>الفصل 15: الأنواع</h3>
+							<div class="gc-goal"><strong>🎯 هنتعلم إيه؟</strong><span>كل قيمة ليها نوع، وإزاي نعرف النوع، ونقارن، ونحوّل.</span></div>
+						</header>
+						<div class="gc-body">
+							<section class="gc-topic">
+								<div class="gc-topic-head"><span class="gc-topic-num">1</span><h4>نوعين أساسيين</h4></div>
+								<div class="gc-compare-grid">
+									<div class="gc-mini-box"><strong>الرقم (<code class="gc-ic">Number</code>)</strong><p>من غير تنصيص. بنقدر نحسب بيه. مثال: <code class="gc-ic">10</code></p></div>
+									<div class="gc-mini-box"><strong>النص (<code class="gc-ic">String</code>)</strong><p>بين تنصيص. بنطبعه زي ما هو. مثال: <code class="gc-ic">"Good morning."</code> وكمان <code class="gc-ic">"5+7"</code> و <code class="gc-ic">"1000 codycoins"</code></p></div>
+								</div>
+								<div class="gc-code-card">
+									<div class="gc-code-bar"><span class="gc-code-lang"><i></i>JS · مثالين على النوع</span><div class="gc-code-actions"><button class="gc-btn-copy" type="button">نسخ</button><button class="gc-btn-try" type="button" data-run-code='let fee = 1000;\nconsole.log(fee, typeof fee);\nfee = "1000 codycoins";\nconsole.log(fee, typeof fee);'>جرّب في المحرر ▶</button></div></div>
+<pre dir="ltr"><code><span class="tk-kw">let</span> fee = <span class="tk-num">1000</span>;                 <span class="tk-com">// رقم</span>
+<span class="tk-kw">let</span> fee = <span class="tk-str">"1000 codycoins"</span>;      <span class="tk-com">// نص (في برنامج تاني)</span></code></pre>
+								</div>
+								<p>أي حاجة بين علامات تنصيص بتبقى نص، حتى لو جواها رقم. يعني <code class="gc-ic">"100"</code> نص وليس رقم.</p>
+							</section>
+
+							<section class="gc-topic">
+								<div class="gc-topic-head"><span class="gc-topic-num">2</span><h4>نعرف النوع بـ <code class="gc-ic">typeof</code></h4></div>
+								<div class="gc-code-card">
+									<div class="gc-code-bar"><span class="gc-code-lang"><i></i>JS · فحص النوع</span><div class="gc-code-actions"><button class="gc-btn-copy" type="button">نسخ</button><button class="gc-btn-try" type="button">جرّب في المحرر ▶</button></div></div>
+<pre dir="ltr"><code><span class="tk-fn">console.log</span>(<span class="tk-kw">typeof</span> <span class="tk-num">500</span>);              <span class="tk-com">// number</span>
+<span class="tk-fn">console.log</span>(<span class="tk-kw">typeof</span> <span class="tk-str">"500 codycoins"</span>);  <span class="tk-com">// string</span>
+<span class="tk-fn">console.log</span>(<span class="tk-kw">typeof</span> <span class="tk-str">"100"</span>);            <span class="tk-com">// string</span>
+<span class="tk-fn">console.log</span>(<span class="tk-kw">typeof</span> <span class="tk-str">"7"</span>);              <span class="tk-com">// string</span></code></pre>
+									<div class="gc-output"><span class="gc-out-label">› النتيجة:</span><span class="gc-out-val">number
+string
+string
+string</span></div>
+								</div>
+							</section>
+
+							<section class="gc-topic">
+								<div class="gc-topic-head"><span class="gc-topic-num">3</span><h4>المقارنة: <code class="gc-ic">==</code> و <code class="gc-ic">===</code></h4></div>
+								<div class="gc-compare-grid">
+									<div class="gc-mini-box"><strong><code class="gc-ic">==</code></strong><p>بتقارن <strong>القيمة بس</strong>.</p></div>
+									<div class="gc-mini-box"><strong><code class="gc-ic">===</code></strong><p>بتقارن <strong>القيمة والنوع مع بعض</strong> (أدق).</p></div>
+								</div>
+								<div class="gc-code-card">
+									<div class="gc-code-bar"><span class="gc-code-lang"><i></i>JS · الفرق بين == و ===</span><div class="gc-code-actions"><button class="gc-btn-copy" type="button">نسخ</button><button class="gc-btn-try" type="button">جرّب في المحرر ▶</button></div></div>
+<pre dir="ltr"><code><span class="tk-fn">console.log</span>(<span class="tk-num">100</span> == <span class="tk-str">"100"</span>);    <span class="tk-com">// true  (القيمة واحدة)</span>
+<span class="tk-fn">console.log</span>(<span class="tk-num">100</span> === <span class="tk-str">"100"</span>);   <span class="tk-com">// false (رقم ضد نص)</span>
+<span class="tk-fn">console.log</span>(<span class="tk-num">1</span> === <span class="tk-num">1</span>);         <span class="tk-com">// true</span>
+<span class="tk-fn">console.log</span>(<span class="tk-num">100</span> === <span class="tk-num">500</span>);     <span class="tk-com">// false</span>
+<span class="tk-fn">console.log</span>(<span class="tk-str">"Good morning"</span> === <span class="tk-str">"Good morning"</span>);  <span class="tk-com">// true</span>
+<span class="tk-fn">console.log</span>(<span class="tk-str">"Good morning"</span> === <span class="tk-str">"Good night"</span>);    <span class="tk-com">// false</span></code></pre>
+									<div class="gc-output"><span class="gc-out-label">› النتيجة:</span><span class="gc-out-val">true
+false
+true
+false
+true
+false</span></div>
+								</div>
+								<p><code class="gc-ic">===</code> بتدي <code class="gc-ic">true</code> بس لو القيمة والنوع الاتنين متطابقين.</p>
+							</section>
+
+							<section class="gc-topic">
+								<div class="gc-topic-head"><span class="gc-topic-num">4</span><h4>التحويل بين الأنواع</h4></div>
+								<div class="gc-code-card">
+									<div class="gc-code-bar"><span class="gc-code-lang"><i></i>JS · Number() و String()</span><div class="gc-code-actions"><button class="gc-btn-copy" type="button">نسخ</button><button class="gc-btn-try" type="button">جرّب في المحرر ▶</button></div></div>
+<pre dir="ltr"><code><span class="tk-fn">console.log</span>(<span class="tk-fn">Number</span>(<span class="tk-str">"10"</span>));   <span class="tk-com">// 10  (نص ← رقم)</span>
+<span class="tk-fn">console.log</span>(<span class="tk-fn">String</span>(<span class="tk-num">500</span>));    <span class="tk-com">// "500"  (رقم ← نص)</span></code></pre>
+									<div class="gc-output"><span class="gc-out-label">› النتيجة:</span><span class="gc-out-val">10
+500</span></div>
+								</div>
+								<p>ولو حاولنا نحوّل حاجة مش رقم لرقم بنحصل على <code class="gc-ic">NaN</code> ومعناها <code class="gc-ic">Not a Number</code> (مش رقم):</p>
+								<div class="gc-code-card">
+									<div class="gc-code-bar"><span class="gc-code-lang"><i></i>JS · نتيجة NaN</span><div class="gc-code-actions"><button class="gc-btn-copy" type="button">نسخ</button><button class="gc-btn-try" type="button">جرّب في المحرر ▶</button></div></div>
+<pre dir="ltr"><code><span class="tk-fn">console.log</span>(<span class="tk-fn">Number</span>(<span class="tk-str">"hello"</span>));   <span class="tk-com">// NaN</span></code></pre>
+									<div class="gc-output"><span class="gc-out-label">› النتيجة:</span><span class="gc-out-val">NaN</span></div>
+								</div>
+							</section>
+
+							<div class="gc-mistakes">
+								<h4>⚠️ أخطاء شائعة</h4>
+								<ul>
+									<li>الظن إن <code class="gc-ic">"100"</code> رقم. هو نص.</li>
+									<li>نسيان إن <code class="gc-ic">===</code> بتفرّق بين الرقم والنص.</li>
+									<li>كتابة <code class="gc-ic">Number</code> و <code class="gc-ic">String</code> بحرف صغير.</li>
+								</ul>
+							</div>
+
+							<div class="gc-practice">
+								<div class="gc-practice-head"><h4>✏️ تدريب</h4></div>
+								<p class="gc-practice-prompt">اطلب من الكمبيوتر يحدد نوع <code class="gc-ic">"100"</code>.</p>
+								<div class="gc-practice-actions"><button class="gc-reveal-btn" type="button">اكشف الحل 👀</button></div>
+								<div class="gc-practice-sol" hidden>
+									<div class="gc-code-card">
+										<div class="gc-code-bar"><span class="gc-code-lang"><i></i>الحل</span><div class="gc-code-actions"><button class="gc-btn-copy" type="button">نسخ</button><button class="gc-btn-try" type="button">جرّب في المحرر ▶</button></div></div>
+<pre dir="ltr"><code><span class="tk-fn">console.log</span>(<span class="tk-kw">typeof</span> <span class="tk-str">"100"</span>);</code></pre>
+										<div class="gc-output"><span class="gc-out-label">› النتيجة:</span><span class="gc-out-val">string</span></div>
+									</div>
+								</div>
+							</div>
+						</div>
+						<footer class="gc-footer">
+							<button class="gc-done-btn" type="button" data-done-btn="15">☐ خلصت فهم الفصل</button>
+							<div class="gc-pager">
+								<button class="gc-page-btn" type="button" data-goto-gch="14">→ الفصل السابق</button>
+								<button class="gc-page-btn primary" type="button" data-goto-gch="16">الفصل التالي ←</button>
+							</div>
+						</footer>
+					</article>
+
+					<!-- ═══ CHAPTER 16 ═══ -->
+					<article class="guide-chapter" data-gch="16" hidden>
+						<header class="gc-header">
+							<div class="gc-header-top">
+								<div class="gc-badges"><span class="gc-badge">الفصل 16</span><span class="gc-badge">المصفوفات (Arrays)</span></div>
+								<button class="gc-jump-qa" type="button" data-jump-chapter="16">حل أسئلة الفصل ←</button>
+							</div>
+							<h3>الفصل 16: المصفوفة</h3>
+							<div class="gc-goal"><strong>🎯 هنتعلم إيه؟</strong><span>إزاي نخزّن قايمة قيم في متغير واحد.</span></div>
+						</header>
+						<div class="gc-body">
+							<section class="gc-topic">
+								<div class="gc-topic-head"><span class="gc-topic-num">1</span><h4>يعني إيه مصفوفة (Array)؟</h4></div>
+								<p>المصفوفة زي <strong>قايمة أو أدراج جنب بعض</strong>: بنخزّن فيها قيم كتير في متغير واحد. بنكتبها بين <code class="gc-ic">[ ]</code> والقيم بينها <code class="gc-ic">,</code>.</p>
+								<div class="gc-code-card">
+									<div class="gc-code-bar"><span class="gc-code-lang"><i></i>JS · تعريف مصفوفة</span><div class="gc-code-actions"><button class="gc-btn-copy" type="button">نسخ</button><button class="gc-btn-try" type="button">جرّب في المحرر ▶</button></div></div>
+<pre dir="ltr"><code><span class="tk-kw">let</span> tempList = [<span class="tk-num">36</span>, <span class="tk-num">36</span>, <span class="tk-num">26</span>, <span class="tk-num">27</span>, <span class="tk-num">28</span>, <span class="tk-num">33</span>, <span class="tk-num">36</span>];</code></pre>
+								</div>
+							</section>
+
+							<section class="gc-topic">
+								<div class="gc-topic-head"><span class="gc-topic-num">2</span><h4>نوصل لأي عنصر برقم ترتيبه (index)</h4></div>
+								<p>كل عنصر ليه رقم ترتيب، والعد بيبدأ من <code class="gc-ic">0</code> مش من <code class="gc-ic">1</code>:</p>
+								<div class="gc-array-vis" aria-label="ترتيب عناصر مصفوفة tempList">
+									<div class="gc-arr-cell"><span class="gc-arr-idx">[0]</span><span class="gc-arr-val">36</span></div>
+									<div class="gc-arr-cell"><span class="gc-arr-idx">[1]</span><span class="gc-arr-val">36</span></div>
+									<div class="gc-arr-cell highlight"><span class="gc-arr-idx">[2]</span><span class="gc-arr-val">26</span></div>
+									<div class="gc-arr-cell"><span class="gc-arr-idx">[3]</span><span class="gc-arr-val">27</span></div>
+									<div class="gc-arr-cell"><span class="gc-arr-idx">[4]</span><span class="gc-arr-val">28</span></div>
+									<div class="gc-arr-cell highlight"><span class="gc-arr-idx">[5]</span><span class="gc-arr-val">33</span></div>
+									<div class="gc-arr-cell"><span class="gc-arr-idx">[6]</span><span class="gc-arr-val">36</span></div>
+								</div>
+								<div class="gc-code-card">
+									<div class="gc-code-bar"><span class="gc-code-lang"><i></i>JS · قراءة عناصر المصفوفة</span><div class="gc-code-actions"><button class="gc-btn-copy" type="button">نسخ</button><button class="gc-btn-try" type="button" data-run-code='let tempList = [36, 36, 26, 27, 28, 33, 36];\nconsole.log(tempList[2]);\nconsole.log(tempList[5]);\nconsole.log(tempList);'>جرّب في المحرر ▶</button></div></div>
+<pre dir="ltr"><code><span class="tk-fn">console.log</span>(tempList[<span class="tk-num">2</span>]);   <span class="tk-com">// 26 (التالت)</span>
+<span class="tk-fn">console.log</span>(tempList[<span class="tk-num">5</span>]);   <span class="tk-com">// 33 (السادس)</span>
+<span class="tk-fn">console.log</span>(tempList);      <span class="tk-com">// بيطبع المصفوفة كلها</span></code></pre>
+									<div class="gc-output"><span class="gc-out-label">› النتيجة:</span><span class="gc-out-val">26
+33
+[36, 36, 26, 27, 28, 33, 36]</span></div>
+								</div>
+								<p>العنصر الأول رقمه <code class="gc-ic">0</code>. وعشان كدا الـ <code class="gc-ic">33</code> مكانه <code class="gc-ic">[5]</code>.</p>
+							</section>
+
+							<section class="gc-topic">
+								<div class="gc-topic-head"><span class="gc-topic-num">3</span><h4>عدد العناصر: <code class="gc-ic">length</code></h4></div>
+								<div class="gc-code-card">
+									<div class="gc-code-bar"><span class="gc-code-lang"><i></i>JS · طول المصفوفة</span><div class="gc-code-actions"><button class="gc-btn-copy" type="button">نسخ</button><button class="gc-btn-try" type="button" data-run-code='let tempList = [36, 36, 26, 27, 28, 33, 36];\nconsole.log(tempList.length);'>جرّب في المحرر ▶</button></div></div>
+<pre dir="ltr"><code><span class="tk-fn">console.log</span>(tempList.length);   <span class="tk-com">// 7</span></code></pre>
+									<div class="gc-output"><span class="gc-out-label">› النتيجة:</span><span class="gc-out-val">7</span></div>
+								</div>
+							</section>
+
+							<section class="gc-topic">
+								<div class="gc-topic-head"><span class="gc-topic-num">4</span><h4>نجمع عناصر المصفوفة بـ <code class="gc-ic">for</code></h4></div>
+								<div class="gc-code-card">
+									<div class="gc-code-bar"><span class="gc-code-lang"><i></i>JS · حساب متوسط درجات الحرارة</span><div class="gc-code-actions"><button class="gc-btn-copy" type="button">نسخ</button><button class="gc-btn-try" type="button">جرّب في المحرر ▶</button></div></div>
+<pre dir="ltr"><code><span class="tk-kw">let</span> tempList = [<span class="tk-num">36</span>, <span class="tk-num">36</span>, <span class="tk-num">26</span>, <span class="tk-num">27</span>, <span class="tk-num">28</span>, <span class="tk-num">33</span>, <span class="tk-num">36</span>];
+<span class="tk-kw">let</span> total = <span class="tk-num">0</span>;
+<span class="tk-kw">for</span> (<span class="tk-kw">let</span> i = <span class="tk-num">0</span>; i &lt; <span class="tk-num">7</span>; i++) {
+  total = total + tempList[i];
+}
+<span class="tk-fn">console.log</span>(total / <span class="tk-num">7</span>);</code></pre>
+									<div class="gc-output"><span class="gc-out-label">› النتيجة:</span><span class="gc-out-val">31.714285714285715</span></div>
+								</div>
+								<p>شرح:</p>
+								<ul class="gc-list">
+									<li><code class="gc-ic">total = 0</code> ← صندوق المجموع بيبدأ من صفر.</li>
+									<li>الحلقة بتلف على أرقام الترتيب من <code class="gc-ic">0</code> لـ <code class="gc-ic">6</code> (<code class="gc-ic">i &lt; 7</code>).</li>
+									<li>في كل لفة بنضيف <code class="gc-ic">tempList[i]</code> على المجموع.</li>
+									<li>بعد الحلقة: <code class="gc-ic">total = 222</code>.</li>
+									<li><code class="gc-ic">total / 7</code> ← المتوسط (المجموع ÷ العدد) <code class="gc-ic">≈ 31.71</code></li>
+								</ul>
+								<div class="guide-bento-note">📐 المتوسط = المجموع ÷ عدد العناصر.</div>
+								<p style="margin-top:11px">مثال تاني: مسافات الجري:</p>
+								<div class="gc-code-card">
+									<div class="gc-code-bar"><span class="gc-code-lang"><i></i>JS · متوسط الجري</span><div class="gc-code-actions"><button class="gc-btn-copy" type="button">نسخ</button><button class="gc-btn-try" type="button">جرّب في المحرر ▶</button></div></div>
+<pre dir="ltr"><code><span class="tk-kw">let</span> runLogs = [<span class="tk-num">5</span>, <span class="tk-num">2</span>, <span class="tk-num">4</span>, <span class="tk-num">1</span>, <span class="tk-num">3</span>, <span class="tk-num">3</span>];
+<span class="tk-kw">let</span> total = <span class="tk-num">0</span>;
+<span class="tk-kw">for</span> (<span class="tk-kw">let</span> i = <span class="tk-num">0</span>; i &lt; <span class="tk-num">6</span>; i++) {
+  total = total + runLogs[i];
+}
+<span class="tk-fn">console.log</span>(total / <span class="tk-num">6</span>);   <span class="tk-com">// 3</span></code></pre>
+									<div class="gc-output"><span class="gc-out-label">› النتيجة:</span><span class="gc-out-val">3</span></div>
+								</div>
+								<p>لاحظ: الرقم في <code class="gc-ic">i &lt; 6</code> هو عدد عناصر المصفوفة (6 عناصر).</p>
+							</section>
+
+							<div class="gc-mistakes">
+								<h4>⚠️ أخطاء شائعة</h4>
+								<ul>
+									<li>العد من <code class="gc-ic">1</code> بدل <code class="gc-ic">0</code>.</li>
+									<li>نسيان <code class="gc-ic">,</code> بين العناصر.</li>
+									<li>كتابة اسم المصفوفة بشكل مختلف: <code class="gc-ic">templist</code> غير <code class="gc-ic">tempList</code>.</li>
+									<li>استخدام <code class="gc-ic">i &lt;= 6</code> فبيجيب عنصر مش موجود.</li>
+								</ul>
+							</div>
+
+							<div class="gc-practice">
+								<div class="gc-practice-head"><h4>✏️ تدريب</h4></div>
+								<p class="gc-practice-prompt">المسافات هي <code class="gc-ic">5، 2، 4، 1، 3، 3</code> كم. خزّنها في مصفوفة اسمها <code class="gc-ic">runLogs</code>.</p>
+								<div class="gc-practice-actions"><button class="gc-reveal-btn" type="button">اكشف الحل 👀</button></div>
+								<div class="gc-practice-sol" hidden>
+									<div class="gc-code-card">
+										<div class="gc-code-bar"><span class="gc-code-lang"><i></i>الحل</span><div class="gc-code-actions"><button class="gc-btn-copy" type="button">نسخ</button><button class="gc-btn-try" type="button">جرّب في المحرر ▶</button></div></div>
+<pre dir="ltr"><code><span class="tk-kw">let</span> runLogs = [<span class="tk-num">5</span>, <span class="tk-num">2</span>, <span class="tk-num">4</span>, <span class="tk-num">1</span>, <span class="tk-num">3</span>, <span class="tk-num">3</span>];</code></pre>
+									</div>
+								</div>
+							</div>
+						</div>
+						<footer class="gc-footer">
+							<button class="gc-done-btn" type="button" data-done-btn="16">☐ خلصت فهم الفصل</button>
+							<div class="gc-pager">
+								<button class="gc-page-btn" type="button" data-goto-gch="15">→ الفصل السابق</button>
+								<button class="gc-page-btn primary" type="button" data-goto-gch="17">الفصل التالي ←</button>
+							</div>
+						</footer>
+					</article>
+
+					<!-- ═══ CHAPTER 17 (REVIEW) ═══ -->
+					<article class="guide-chapter" data-gch="17" hidden>
+						<header class="gc-header">
+							<div class="gc-header-top">
+								<div class="gc-badges"><span class="gc-badge">الفصل 17</span><span class="gc-badge review">مراجعة الفهم (15 و 16)</span></div>
+								<button class="gc-jump-qa" type="button" data-jump-chapter="17">حل أسئلة الفصل ←</button>
+							</div>
+							<h3>الفصل 17: مراجعة الفهم (15 و 16)</h3>
+							<div class="gc-goal"><strong>🎯 هنتعلم إيه؟</strong><span>المراجعة النهائية للأنواع والمصفوفات وحساب المتوسط.</span></div>
+						</header>
+						<div class="gc-body">
+							<div class="gc-checklist">
+								<h4>✅ نقط المراجعة</h4>
+								<ul>
+									<li><span>✅</span><span>الرقم من غير تنصيص، والنص بين تنصيص.</span></li>
+									<li><span>✅</span><span><code class="gc-ic">typeof</code> بتقول النوع.</span></li>
+									<li><span>✅</span><span><code class="gc-ic">===</code> بتقارن القيمة والنوع، و <code class="gc-ic">==</code> بتقارن القيمة بس.</span></li>
+									<li><span>✅</span><span><code class="gc-ic">Number()</code> تحوّل لرقم، و <code class="gc-ic">String()</code> تحوّل لنص، و <code class="gc-ic">NaN</code> يعني مش رقم.</span></li>
+									<li><span>✅</span><span>المصفوفة بين <code class="gc-ic">[ ]</code>، والعد يبدأ من <code class="gc-ic">0</code>.</span></li>
+									<li><span>✅</span><span><code class="gc-ic">.length</code> عدد العناصر.</span></li>
+									<li><span>✅</span><span>المتوسط = المجموع ÷ العدد.</span></li>
+								</ul>
+							</div>
+
+							<section class="gc-topic">
+								<div class="gc-topic-head"><span class="gc-topic-num">★</span><h4>أمثلة المراجعة النهائية</h4></div>
+								<div class="gc-code-card">
+									<div class="gc-code-bar"><span class="gc-code-lang"><i></i>JS · typeof</span><div class="gc-code-actions"><button class="gc-btn-copy" type="button">نسخ</button><button class="gc-btn-try" type="button">جرّب في المحرر ▶</button></div></div>
+<pre dir="ltr"><code><span class="tk-fn">console.log</span>(<span class="tk-kw">typeof</span> <span class="tk-num">500</span>);
+<span class="tk-fn">console.log</span>(<span class="tk-kw">typeof</span> <span class="tk-str">"500codycoins"</span>);</code></pre>
+									<div class="gc-output"><span class="gc-out-label">› النتيجة:</span><span class="gc-out-val">number
+string</span></div>
+								</div>
+
+								<div class="gc-code-card">
+									<div class="gc-code-bar"><span class="gc-code-lang"><i></i>JS · المقارنة الصارمة ===</span><div class="gc-code-actions"><button class="gc-btn-copy" type="button">نسخ</button><button class="gc-btn-try" type="button">جرّب في المحرر ▶</button></div></div>
+<pre dir="ltr"><code><span class="tk-fn">console.log</span>(<span class="tk-num">1</span> === <span class="tk-str">"1"</span>);</code></pre>
+									<div class="gc-output"><span class="gc-out-label">› النتيجة:</span><span class="gc-out-val">false</span></div>
+								</div>
+
+								<div class="gc-code-card">
+									<div class="gc-code-bar"><span class="gc-code-lang"><i></i>JS · التحويل بين الأنواع</span><div class="gc-code-actions"><button class="gc-btn-copy" type="button">نسخ</button><button class="gc-btn-try" type="button">جرّب في المحرر ▶</button></div></div>
+<pre dir="ltr"><code><span class="tk-fn">console.log</span>(<span class="tk-fn">Number</span>(<span class="tk-str">"5"</span>));
+<span class="tk-fn">console.log</span>(<span class="tk-fn">String</span>(<span class="tk-num">10</span>));</code></pre>
+									<div class="gc-output"><span class="gc-out-label">› النتيجة:</span><span class="gc-out-val">5
+10</span></div>
+								</div>
+
+								<div class="gc-code-card">
+									<div class="gc-code-bar"><span class="gc-code-lang"><i></i>JS · عنصر من المصفوفة</span><div class="gc-code-actions"><button class="gc-btn-copy" type="button">نسخ</button><button class="gc-btn-try" type="button">جرّب في المحرر ▶</button></div></div>
+<pre dir="ltr"><code><span class="tk-kw">let</span> tempList = [<span class="tk-num">10</span>, <span class="tk-num">15</span>, <span class="tk-num">13</span>, <span class="tk-num">16</span>, <span class="tk-num">14</span>, <span class="tk-num">12</span>, <span class="tk-num">17</span>];
+<span class="tk-fn">console.log</span>(tempList[<span class="tk-num">2</span>]);</code></pre>
+									<div class="gc-output"><span class="gc-out-label">› النتيجة:</span><span class="gc-out-val">13</span></div>
+								</div>
+
+								<div class="gc-code-card">
+									<div class="gc-code-bar"><span class="gc-code-lang"><i></i>JS · المتوسط والطول</span><div class="gc-code-actions"><button class="gc-btn-copy" type="button">نسخ</button><button class="gc-btn-try" type="button">جرّب في المحرر ▶</button></div></div>
+<pre dir="ltr"><code><span class="tk-kw">let</span> tempList = [<span class="tk-num">5</span>, <span class="tk-num">8</span>, <span class="tk-num">7</span>, <span class="tk-num">10</span>, <span class="tk-num">6</span>, <span class="tk-num">9</span>];
+<span class="tk-kw">let</span> total = <span class="tk-num">0</span>;
+<span class="tk-kw">for</span> (<span class="tk-kw">let</span> i = <span class="tk-num">0</span>; i &lt; <span class="tk-num">6</span>; i++) {
+  total = total + tempList[i];
+}
+<span class="tk-fn">console.log</span>(total / <span class="tk-num">6</span>);
+<span class="tk-fn">console.log</span>(tempList.length);</code></pre>
+									<div class="gc-output"><span class="gc-out-label">› النتيجة:</span><span class="gc-out-val">7.5
+6</span></div>
+								</div>
+							</section>
+						</div>
+						<footer class="gc-footer">
+							<button class="gc-done-btn" type="button" data-done-btn="17">☐ خلصت فهم الفصل</button>
+							<div class="gc-pager">
+								<button class="gc-page-btn" type="button" data-goto-gch="16">→ الفصل السابق</button>
+								<button class="gc-page-btn primary" type="button" data-jump-chapter="1">ابدأ حل الأسئلة ←</button>
+							</div>
+						</footer>
+					</article>
+				</div>
+			</div>
+		</section>
+		<!-- ═══ END STUDY GUIDE SECTION ═══ -->
+
 		<section class="workspace" id="chapters">
 			<div class="section-intro">
 				<div><span class="section-kicker">مكتبة الحلول</span>
@@ -8057,15 +9859,222 @@ console.log("✅ خلصنا!");</textarea>
 				badge.hidden = true; status.textContent = 'جاهز'; status.style.color = '';
 			});
 
+			function loadIntoPlayground(code, scroll) {
+				editor.value = code;
+				updateLines();
+				tabs.forEach(t => t.classList.toggle('active', t.dataset.tab === 'editor'));
+				Object.entries(panes).forEach(([key, el]) => el.classList.toggle('pg-pane-hidden', key !== 'editor'));
+				status.textContent = 'جاهز للتشغيل';
+				status.style.color = '';
+				if (scroll) {
+					document.getElementById('playground').scrollIntoView({ behavior: 'smooth', block: 'start' });
+				}
+				editor.focus({ preventScroll: !!scroll });
+				notify('تم تحميل الكود — اضغط تشغيل!');
+			}
+			window.loadIntoPlayground = loadIntoPlayground;
+
 			document.querySelectorAll('.pg-snippet').forEach(btn => {
 				btn.addEventListener('click', () => {
-					editor.value = btn.dataset.code.replace(/\\n/g, '\n');
-					updateLines();
-					tabs.forEach(t => t.classList.toggle('active', t.dataset.tab === 'editor'));
-					Object.entries(panes).forEach(([key, el]) => el.classList.toggle('pg-pane-hidden', key !== 'editor'));
-					editor.focus();
-					notify('تم تحميل الكود — اضغط تشغيل!');
+					loadIntoPlayground(btn.dataset.code.replace(/\\n/g, '\n'), false);
 				});
+			});
+		})();
+
+		/* ═══ STUDY GUIDE LOGIC ═══ */
+		(function () {
+			const guideSection = document.getElementById('guide');
+			if (!guideSection) return;
+
+			/* 1. Quick Reference Hub Tabs & Collapse */
+			const refTabs = [...guideSection.querySelectorAll('.guide-ref-tab')];
+			const refPanes = [...guideSection.querySelectorAll('.guide-ref-pane')];
+			const refBody = document.getElementById('guideRefBody');
+			const refToggle = document.getElementById('guideRefToggle');
+
+			function setRefBodyOpen(open) {
+				refBody.hidden = !open;
+				refToggle.setAttribute('aria-expanded', open);
+				refToggle.textContent = open ? 'إخفاء الأساسيات ⌃' : 'عرض الأساسيات ⌄';
+			}
+
+			refTabs.forEach(tab => {
+				tab.addEventListener('click', () => {
+					const target = tab.dataset.refTab;
+					refTabs.forEach(t => {
+						const active = t === tab;
+						t.classList.toggle('active', active);
+						t.setAttribute('aria-selected', active);
+					});
+					refPanes.forEach(p => { p.hidden = p.dataset.refPane !== target; });
+					if (refBody.hidden) setRefBodyOpen(true);
+				});
+			});
+
+			refToggle.addEventListener('click', () => setRefBodyOpen(refBody.hidden));
+
+			/* 2. Booklet Navigation, View-All Mode & Search */
+			const navItems = [...guideSection.querySelectorAll('.guide-nav-item')];
+			const chapterPanels = [...guideSection.querySelectorAll('.guide-chapter')];
+			const guideStage = document.getElementById('guideStage');
+			const guideSearch = document.getElementById('guideSearchInput');
+			const guideNavEmpty = document.getElementById('guideNavEmpty');
+			const viewAllBtn = document.getElementById('guideViewAllBtn');
+
+			let activeGch = '1';
+			let viewAll = false;
+
+			function renderChaptersVisibility() {
+				const q = guideSearch.value.trim().toLowerCase();
+				let visibleNavCount = 0;
+				let firstMatched = null;
+
+				navItems.forEach(btn => {
+					const gch = btn.dataset.gch;
+					const panel = chapterPanels.find(p => p.dataset.gch === gch);
+					const match = !q || (panel && panel.innerText.toLowerCase().includes(q));
+					btn.hidden = !match;
+					btn.classList.toggle('active', !viewAll && gch === activeGch);
+					if (match) {
+						visibleNavCount++;
+						if (!firstMatched) firstMatched = gch;
+					}
+				});
+
+				guideNavEmpty.hidden = visibleNavCount > 0;
+
+				if (!viewAll && q && firstMatched) {
+					const currentBtn = navItems.find(b => b.dataset.gch === activeGch);
+					if (currentBtn && currentBtn.hidden) {
+						activeGch = firstMatched;
+						navItems.forEach(b => b.classList.toggle('active', b.dataset.gch === activeGch));
+					}
+				}
+
+				chapterPanels.forEach(panel => {
+					const gch = panel.dataset.gch;
+					const btn = navItems.find(b => b.dataset.gch === gch);
+					const matched = !btn || !btn.hidden;
+					panel.hidden = viewAll ? !matched : (gch !== activeGch);
+				});
+			}
+
+			function selectChapter(gch, shouldScroll) {
+				activeGch = String(gch);
+				renderChaptersVisibility();
+				const activePanel = chapterPanels.find(p => p.dataset.gch === activeGch);
+				if (shouldScroll && activePanel) {
+					const target = viewAll ? activePanel : guideStage;
+					target.scrollIntoView({ behavior: 'smooth', block: 'start' });
+				}
+			}
+
+			navItems.forEach(btn => {
+				btn.addEventListener('click', () => {
+					selectChapter(btn.dataset.gch, window.innerWidth <= 960 || viewAll);
+				});
+			});
+
+			guideSection.querySelectorAll('[data-goto-gch]').forEach(btn => {
+				btn.addEventListener('click', () => selectChapter(btn.dataset.gotoGch, true));
+			});
+
+			viewAllBtn.addEventListener('click', () => {
+				viewAll = !viewAll;
+				viewAllBtn.classList.toggle('active', viewAll);
+				viewAllBtn.textContent = viewAll ? 'عرض فصل واحد' : 'عرض كل الفصول';
+				renderChaptersVisibility();
+			});
+
+			guideSearch.addEventListener('input', renderChaptersVisibility);
+
+			/* 3. Progress Persistence */
+			const STORAGE_KEY = 'zeroOneGuideDone';
+			let doneSet = new Set();
+			try {
+				const saved = JSON.parse(localStorage.getItem(STORAGE_KEY) || '[]');
+				if (Array.isArray(saved)) doneSet = new Set(saved.map(String));
+			} catch { /* ignore storage restrictions */ }
+
+			const progressText = document.getElementById('guideProgressText');
+			const progressFill = document.getElementById('guideProgressFill');
+			const doneBtns = [...guideSection.querySelectorAll('[data-done-btn]')];
+
+			function syncProgressUI() {
+				const count = doneSet.size;
+				progressText.textContent = `${count} / 17 مكتمل`;
+				progressFill.style.width = `${Math.round((count / 17) * 100)}%`;
+
+				navItems.forEach(btn => btn.classList.toggle('done', doneSet.has(btn.dataset.gch)));
+				doneBtns.forEach(btn => {
+					const isDone = doneSet.has(btn.dataset.doneBtn);
+					btn.classList.toggle('done', isDone);
+					btn.textContent = isDone ? '✅ تم فهم الفصل' : '☐ خلصت فهم الفصل';
+				});
+			}
+
+			doneBtns.forEach(btn => {
+				btn.addEventListener('click', () => {
+					const id = btn.dataset.doneBtn;
+					if (doneSet.has(id)) {
+						doneSet.delete(id);
+						notify(`تم إلغاء علامة الفصل ${id}`);
+					} else {
+						doneSet.add(id);
+						notify(`أحسنت! خلصت الفصل ${id} 🎉`);
+					}
+					try { localStorage.setItem(STORAGE_KEY, JSON.stringify([...doneSet])); } catch {}
+					syncProgressUI();
+				});
+			});
+			syncProgressUI();
+
+			/* 4. Jump to Solutions Chapter */
+			guideSection.querySelectorAll('[data-jump-chapter]').forEach(btn => {
+				btn.addEventListener('click', () => {
+					const ch = btn.dataset.jumpChapter;
+					if (input && input.value.trim()) {
+						input.value = '';
+						filter();
+					}
+					const targetCard = document.querySelector(`.chapter-card[data-chapter="${ch}"]`);
+					if (targetCard) {
+						toggle(targetCard, true);
+						targetCard.scrollIntoView({ behavior: 'smooth', block: 'start' });
+					}
+				});
+			});
+
+			/* 5. Reveal Practice Solution */
+			guideSection.querySelectorAll('.gc-reveal-btn').forEach(btn => {
+				btn.addEventListener('click', () => {
+					const practice = btn.closest('.gc-practice');
+					const sol = practice.querySelector('.gc-practice-sol');
+					const willShow = sol.hidden;
+					sol.hidden = !willShow;
+					btn.textContent = willShow ? 'إخفاء الحل 🙈' : 'اكشف الحل 👀';
+				});
+			});
+
+			/* 6. Code Copy & Run in Playground */
+			guideSection.querySelectorAll('.gc-code-card').forEach(card => {
+				const pre = card.querySelector('pre');
+				const copyBtn = card.querySelector('.gc-btn-copy');
+				const tryBtn = card.querySelector('.gc-btn-try');
+
+				if (copyBtn && pre) {
+					copyBtn.addEventListener('click', () => copyText(pre.textContent, 'تم نسخ الكود'));
+				}
+				if (tryBtn && pre) {
+					tryBtn.addEventListener('click', () => {
+						const code = tryBtn.dataset.runCode
+							? tryBtn.dataset.runCode.replace(/\\n/g, '\n')
+							: pre.textContent;
+						if (typeof window.loadIntoPlayground === 'function') {
+							window.loadIntoPlayground(code, true);
+						}
+					});
+				}
 			});
 		})();
 	</script>
